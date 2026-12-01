@@ -532,8 +532,12 @@ body.page-home .demo-bar-row { padding: 5px 0; font-size: 0.86rem; }
     .custom-pitch__list li { padding-left: 10px; }
     .custom-pitch__list span { display: none; }
     .custom-pitch__list b { margin: 0; font-size: 0.92rem; line-height: 1.3; }
-    .custom-pitch .close-actions { flex-direction: column; align-items: stretch; gap: 10px; }
-    .custom-pitch .close-btn { justify-content: center; }
+    /* the call button across the top; email and the PDF side by side under it (three stacked
+       pushed the note off a small phone's screen) */
+    .custom-pitch .close-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .custom-pitch .close-btn { justify-content: center; text-align: center; padding: 0.75rem 0.5rem; font-size: 0.9rem; }
+    .custom-pitch .close-btn--primary { grid-column: 1 / -1; font-size: 0.95rem; }
+    .custom-pitch .close-btn__more { display: none; }
     .custom-pitch__note { margin-top: 12px; font-size: 0.8rem; }
 }
 @media (max-width: 900px) {
