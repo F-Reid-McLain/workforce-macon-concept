@@ -334,6 +334,12 @@ body.page-home .demo-bar-row { padding: 5px 0; font-size: 0.86rem; }
 .custom-pitch__list li { padding-left: 14px; border-left: 2px solid var(--ch-gold); font-size: 0.9rem; line-height: 1.45; color: var(--color-text-secondary); }
 .custom-pitch__list b { display: block; margin-bottom: 2px; font-size: 1rem; color: #fff; }
 .custom-pitch__note { margin: 16px 0 0; font-size: 0.85rem; color: var(--color-text-muted); }
+.custom-pitch__contact { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.92rem; line-height: 1.5; color: var(--color-text-muted); }
+.custom-pitch__contact b { display: block; color: #fff; font-size: 1rem; }
+.custom-pitch__contact > span { display: block; }
+.custom-pitch__contact a { color: var(--ch-gold); text-decoration: none; }
+.custom-pitch__contact a:hover { text-decoration: underline; }
+.custom-pitch__contact + .custom-pitch__note { margin-top: 8px; }
 .custom-pitch .close-actions { justify-content: flex-start; }
 
 /* ----- Section rail: dots on the right edge, labels on hover (wide screens only) ----- */
@@ -528,7 +534,7 @@ body.page-home .demo-bar-row { padding: 5px 0; font-size: 0.86rem; }
     #custom-research .chapter-finding { font-size: 1.75rem; margin-bottom: 18px; }
     .custom-pitch { margin-top: 0; padding: 20px 18px; }
     .custom-pitch__dek { margin-bottom: 16px; font-size: 1rem; }
-    .custom-pitch__list { grid-template-columns: 1fr 1fr; gap: 12px 14px; margin-bottom: 20px; }
+    .custom-pitch__list { grid-template-columns: 1fr 1fr; gap: 12px 14px; margin-bottom: 16px; }
     .custom-pitch__list li { padding-left: 10px; }
     .custom-pitch__list span { display: none; }
     .custom-pitch__list b { margin: 0; font-size: 0.92rem; line-height: 1.3; }
@@ -539,6 +545,10 @@ body.page-home .demo-bar-row { padding: 5px 0; font-size: 0.86rem; }
     .custom-pitch .close-btn--primary { grid-column: 1 / -1; font-size: 0.95rem; }
     .custom-pitch .close-btn__more { display: none; }
     .custom-pitch__note { margin-top: 12px; font-size: 0.8rem; }
+    .custom-pitch__contact { margin-top: 10px; padding-top: 8px; font-size: 0.82rem; line-height: 1.35; }
+    .custom-pitch__contact b { font-size: 0.92rem; }
+    /* (the buttons above already call and email; the card's name and title are what's left to say) */
+    .custom-pitch__org, .custom-pitch .custom-pitch__links, .custom-pitch__contact + .custom-pitch__note { display: none; }
 }
 @media (max-width: 900px) {
     .stop-intro { min-height: 0; padding: 96px 16px 8px; }
