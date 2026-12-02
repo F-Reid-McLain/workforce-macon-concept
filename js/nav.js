@@ -21,10 +21,13 @@
     // only on this page and only at the width where the jump-nav is actually
     // in its horizontal-bar mode.
     const hasJumpNav = !!document.querySelector('.page-jumpnav');
+    // The homepage's commuting story is one long scroll down, so hide-on-scroll kept the menu away for
+    // the whole story; there the header stays put (present mode still hides it, js/commute-intro.js)
+    const pinned = !!document.getElementById('section-commute');
 
     window.addEventListener('scroll', function () {
         const currentY = window.scrollY;
-        const suppressHide = hasJumpNav && window.innerWidth <= 768;
+        const suppressHide = pinned || (hasJumpNav && window.innerWidth <= 768);
         // Mobile rubber-band overscroll at the top fires scroll events with
         // a real delta even though the user hasn't actually scrolled down —
         // that was tripping the hide logic and hiding the nav (hamburger
