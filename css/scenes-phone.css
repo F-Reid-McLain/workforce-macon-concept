@@ -307,3 +307,33 @@ html.scenes .tool-search.is-open .tool-matches {
     max-height: calc(var(--vvh, 100dvh) - env(safe-area-inset-top) - 84px); overflow-y: auto; overscroll-behavior: contain;
 }
 html.scenes .tool-search.is-open .tool-matches button { min-height: 48px; padding: 10px 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); border-radius: 0; font-size: 1rem; }
+
+/* Map screens' phone-only words (index.html): an invitation to tap the plants, and what the hospital stands for.
+   Both sit on the slide's second screen, the map, placed against the slide's foot like the credits */
+.map-tapcue, .map-caption { display: none; }
+html.scenes .map-tapcue, html.scenes .map-caption {
+    display: block; position: absolute; z-index: 2; margin: 0; pointer-events: none;
+    opacity: 0; transition: opacity 0.6s ease 0.5s;
+}
+html.scenes .stop-intro--map.is-map .map-tapcue, html.scenes .stop-intro--map.is-map .map-caption { opacity: 1; }
+html.scenes .map-tapcue {
+    left: 50%; transform: translateX(-50%); bottom: calc(72px + env(safe-area-inset-bottom));
+    display: flex; align-items: center; gap: 10px; white-space: nowrap;
+    padding: 11px 18px; border-radius: 999px; background: var(--ch-gold); color: #1b1608;
+    font: 700 0.95rem/1 var(--font-body); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+html.scenes .stop-intro--map.is-map .map-tapcue.is-done { opacity: 0; transition-delay: 0s; }
+.map-tapcue__dot { width: 10px; height: 10px; border-radius: 50%; background: #1b1608; box-shadow: 0 0 0 0 rgba(27, 22, 8, 0.5); animation: tapcue-ping 1.6s ease-out infinite; }
+@keyframes tapcue-ping { 0% { box-shadow: 0 0 0 0 rgba(27, 22, 8, 0.55); } 100% { box-shadow: 0 0 0 9px rgba(27, 22, 8, 0); } }
+/* the caption: the open ground at the foot of the map screen, above the credits */
+html.scenes .map-caption {
+    bottom: calc(84px + env(safe-area-inset-bottom)); left: 20px; right: 20px; text-align: left;
+    padding: 12px 14px; border-radius: 12px; background: rgba(14, 20, 32, 0.82); border: 1px solid rgba(255, 255, 255, 0.1);
+    font: 500 0.92rem/1.45 var(--font-body); color: #dfe4ec;
+}
+/* the plants glow a few times once the map is complete, until one has been opened */
+html.scenes #grow-intro-map.is-drawn:not(.is-explored) .gm-pin:not(.is-coming) .gm-factory { animation: gm-invite 1.8s ease-in-out 3; }
+@keyframes gm-invite { 0%, 100% { filter: none; } 50% { filter: drop-shadow(0 0 7px rgba(242, 196, 107, 0.95)); } }
+html.scenes #grow-intro-map .gm-hint { display: none; }   /* the pill below says it, larger */
+html.calm .map-tapcue__dot { animation: none; }
+html.calm #grow-intro-map.is-drawn:not(.is-explored) .gm-pin:not(.is-coming) .gm-factory { animation: none; }

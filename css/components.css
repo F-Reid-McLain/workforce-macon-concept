@@ -322,6 +322,7 @@ COMPONENTS CRITERIA FOR INCLUSION:
     width: 90%;
     max-width: 600px;
     max-height: 80vh;
+    max-height: 80dvh;   /* the screen actually visible (phones' toolbars and larger text sizes) */
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -344,6 +345,11 @@ COMPONENTS CRITERIA FOR INCLUSION:
     margin: 0;
     font-size: var(--font-heading-size-md);
 }
+/* A long name (or a phone set to larger text) wraps instead of pushing the × off the edge;
+   the × keeps a thumb-sized target */
+.modal-header { gap: 12px; align-items: flex-start; }
+.modal-header h2 { min-width: 0; overflow-wrap: break-word; hyphens: auto; }
+.modal-header .close { flex: none; display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; margin: -10px -12px -10px 0; }
 
 /* The modal's own scroll container — bounded by .modal-content's
    max-height above, so a touch drag over long content scrolls this
