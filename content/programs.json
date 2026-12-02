@@ -12716,9 +12716,9 @@
    "checked": "2026-10-21"
   },
   {
-   "id": "goodwill-culinary-arts-helms-college-diploma",
-   "name": "Culinary Arts (Helms College)",
-   "org": "goodwill",
+   "id": "helms-culinary-arts-diploma",
+   "name": "Culinary Arts",
+   "org": "helms",
    "earn": "diploma",
    "credential": "Diploma (an AAS is also offered)",
    "length": "About 12 months",
@@ -12739,9 +12739,9 @@
    "checked": "2026-10-21"
   },
   {
-   "id": "goodwill-hvac-r-helms-college-diploma",
-   "name": "HVAC/R (Helms College)",
-   "org": "goodwill",
+   "id": "helms-hvac-r-diploma",
+   "name": "HVAC/R",
+   "org": "helms",
    "earn": "diploma",
    "credential": "",
    "length": "About 12 months",
@@ -12762,9 +12762,9 @@
    "checked": "2026-10-21"
   },
   {
-   "id": "goodwill-medical-assistant-helms-college-diploma",
-   "name": "Medical Assistant (Helms College)",
-   "org": "goodwill",
+   "id": "helms-medical-assistant-diploma",
+   "name": "Medical Assistant",
+   "org": "helms",
    "earn": "diploma",
    "credential": "",
    "length": "About 12 months",
@@ -12785,9 +12785,9 @@
    "checked": "2026-10-21"
   },
   {
-   "id": "goodwill-retail-operations-management-helms-college-associate",
-   "name": "Retail Operations Management (Helms College)",
-   "org": "goodwill",
+   "id": "helms-retail-operations-management-associate",
+   "name": "Retail Operations Management",
+   "org": "helms",
    "earn": "associate",
    "credential": "Associate degree",
    "length": "About 2 years",
@@ -12938,50 +12938,6 @@
    "checked": "2026-10-21"
   },
   {
-   "id": "workforce-dev-e3-career-jumpstart-certificate",
-   "name": "E3 Career Jumpstart",
-   "org": "workforce-dev",
-   "earn": "certificate",
-   "credential": "Central Georgia Tech credentials such as forklift and CPR/First Aid",
-   "length": "4 weeks",
-   "bucket": "weeks",
-   "field": "logistics",
-   "cost": "Free for eligible residents",
-   "campus": "",
-   "places": [
-    "macon"
-   ],
-   "online": false,
-   "options": [],
-   "leadsTo": "Entry-level advanced manufacturing and warehouse jobs. Info sessions Tuesdays: 478-751-6160.",
-   "url": "https://www.maconbibb.us/workforcetrainingprograms/",
-   "source": "https://www.maconbibb.us/workforcetrainingprograms/",
-   "verify": true,
-   "checked": "2026-10-21"
-  },
-  {
-   "id": "eckerd-paxen-youth-career-pathways-ages-16-24-certificate",
-   "name": "Paxen youth career pathways (ages 16–24)",
-   "org": "eckerd",
-   "earn": "certificate",
-   "credential": "GED plus industry certifications",
-   "length": "Months, with follow-up support",
-   "bucket": "months",
-   "field": "basic",
-   "cost": "Free for eligible young adults",
-   "campus": "",
-   "places": [
-    "macon"
-   ],
-   "online": false,
-   "options": [],
-   "leadsTo": "Paid work experience and job placement for out-of-school young adults.",
-   "url": "https://eckerd.org/jobs-training/ga-middlega/",
-   "source": "https://eckerd.org/jobs-training/ga-middlega/",
-   "verify": false,
-   "checked": "2026-10-21"
-  },
-  {
    "id": "job-corps-job-corps-residential-career-training-ages-16-24-certificate",
    "name": "Job Corps residential career training (ages 16–24)",
    "org": "job-corps",
@@ -13022,8 +12978,8 @@
    "online": false,
    "options": [],
    "leadsTo": "Requires at least a high school diploma.",
-   "url": "https://southernusa.salvationarmy.org/uss/news/goodwill-and-the-salvation-army-join-forces-in-macon-georgia",
-   "source": "https://southernusa.salvationarmy.org/uss/news/goodwill-and-the-salvation-army-join-forces-in-macon-georgia",
+   "url": "https://www.salvationarmyusa.org/stories/goodwill-and-the-salvation-army-join-forces-in-macon-georgia/",
+   "source": "https://www.salvationarmyusa.org/stories/goodwill-and-the-salvation-army-join-forces-in-macon-georgia/",
    "verify": true,
    "checked": "2026-10-21"
   },

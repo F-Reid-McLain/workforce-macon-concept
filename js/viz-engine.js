@@ -1423,7 +1423,10 @@ const structuralLinks = [
   // Reuses the same slider machinery a manual drag would, so it stays in
   // sync with the slider's displayed value and with what Reset View
   // restores. 1 = the map's normal default size (see originalSizes above).
-  applySizeScale(1);
+  // (js/main.js defines it; this runs after the data loads, which can now and then beat main.js
+  // itself to the page, so it waits for the page's load in that case)
+  if (typeof applySizeScale === 'function') applySizeScale(1);
+  else addEventListener('load', () => applySizeScale(1), { once: true });
 
   // On-load reveal: fade everything in with a stagger that radiates outward
   // from the hub (hub, then categories, then leaf assets), instead of the

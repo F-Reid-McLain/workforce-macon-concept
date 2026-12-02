@@ -187,6 +187,11 @@ body:not(.embed-mode) .minimap .viz-search { display: none !important; }   /* th
 .info-best span { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-muted); }
 .info-best strong, #viz-info-body .info-best strong, #modal-content .info-best strong { display: block; margin: 0; font-size: 1rem; color: var(--ch-gold); text-align: left; text-transform: none; letter-spacing: normal; }
 .info-best small { font-size: 0.8rem; line-height: 1.45; color: var(--color-text-secondary); }
+/* the organization's own words, quoted from its site, with where and when they were checked */
+.info-quote { margin: 0 0 14px; padding: 2px 0 2px 14px; border-left: 2px solid rgba(242, 196, 107, 0.45); text-align: left; }
+.info-quote p, #viz-info-body .info-quote p, #modal-content .info-quote p { margin: 0 0 6px; text-align: left; }
+.info-quote cite { display: block; font-style: normal; font-size: 0.75rem; color: var(--color-text-muted); }
+.info-quote cite a, #viz-info-body .info-quote cite a, #modal-content .info-quote cite a { display: inline; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; color: var(--ch-gold); text-decoration: underline; font-size: inherit; }
 #asset-modal .modal-content { background: var(--viz-panel-bg); }
 #asset-modal .modal-header { background: var(--viz-panel-header-bg); }
 @keyframes sheet-up { from { transform: translateY(100%); } to { transform: none; } }

@@ -150,11 +150,19 @@ function openAssetModal(assetId, opts) {
     // — nothing upstream strips HTML out of it, so it must be escaped here,
     // at the one place it's actually rendered to real site visitors.
     let html = '';
-    if (asset && asset.bestFor) html += `<p class="info-best"><span>Best known for</span><strong>${escapeHtmlDir(asset.bestFor)}</strong>${asset.bestForWhy ? `<small>${escapeHtmlDir(asset.bestForWhy)}</small>` : ''}</p>`;
+    // bestForWhy and description are the organization's own words, copied exactly from the pages in
+    // asset.source (see content/assets.json), so they're shown in quotation marks with where they came from
+    if (asset && asset.bestFor) html += `<p class="info-best"><span>Best known for</span><strong>${escapeHtmlDir(asset.bestFor)}</strong>${asset.bestForWhy && !(asset.description || '').includes(asset.bestForWhy) ? `<small>“${escapeHtmlDir(asset.bestForWhy)}”</small>` : ''}</p>`;
     const EARN_LABELS = { degree: 'Degree', certificate: 'Certificate', apprenticeship: 'Apprenticeship', diploma: 'GED or diploma', services: 'Help & services' };
     if (asset && asset.earn && asset.earn.length) html += `<p class="info-earn"><span>What you'll earn</span>${Object.keys(EARN_LABELS).filter(e => asset.earn.includes(e)).map(e => `<b class="earn earn--${escapeHtmlDir(e)}">${escapeHtmlDir(EARN_LABELS[e] || e)}</b>`).join('')}</p>`;
-    html += `<p>${asset ? escapeHtmlDir(asset.description || '') : 'Information coming soon...'}</p>`;
-    if (asset && asset.impact)   html += `<p><strong>Community Impact:</strong> ${escapeHtmlDir(asset.impact)}</p>`;
+    const src = asset && asset.source && asset.source.pages && asset.source.pages.length ? asset.source : null;
+    if (asset && asset.description && src) {
+        const when = src.checked ? new Date(src.checked + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+        html += `<blockquote class="info-quote"><p>“${escapeHtmlDir(asset.description)}”</p>`
+            + `<cite>From <a href="${safeHref(src.pages[0])}" target="_blank" rel="noopener">${escapeHtmlDir(shortenUrl(src.pages[0]))}</a>${when ? ` · checked ${escapeHtmlDir(when)}` : ''}</cite></blockquote>`;
+    } else {
+        html += `<p>${asset ? escapeHtmlDir(asset.description || '') : 'Information coming soon...'}</p>`;
+    }
     if (asset && asset.links && asset.links.length) {
         html += `<p><strong>Related Programs:</strong></p><div class="related-links">`;
         html += asset.links.map(l => `<a href="${safeHref(l.url)}" target="_blank" rel="noopener">${escapeHtmlDir(l.label)}</a>`).join('');
