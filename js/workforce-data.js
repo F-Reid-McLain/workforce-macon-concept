@@ -445,7 +445,7 @@
         const hc = data.sectors.find(r => r.sector.startsWith('Health care'));
         const note = document.getElementById('occ-commute-note');
         // The why behind the Jobs headline: the region's trauma center at the highway crossroads, and who staffs it
-        if (note && hc) note.innerHTML = `Macon is home to Middle Georgia's only Level I trauma center, right where <span class="nw">I-75</span> and <span class="nw">I-16</span> meet; the next nearest is <b>85 miles</b> away, in Atlanta. Nurses drive in from across the region: at least <b>${pct(hc)}%</b> of health care jobs here are held by people who live outside the county.`;
+        if (note && hc) note.innerHTML = `Middle Georgia's only Level I trauma center is here. The next one is <b>85 miles</b> away, in Atlanta. At least <b>${pct(hc)}%</b> of health care jobs here go to people from outside the county.`;
     }
     // ===== HEADLINES (computed from the data) =====
     function writeFindings(totalRow, occRows) {
