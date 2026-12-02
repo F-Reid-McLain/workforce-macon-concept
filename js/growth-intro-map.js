@@ -74,6 +74,10 @@
     function showTip(d) {
         const p = d.p;
         if (tipFor !== d) shownAt = performance.now();
+        // (phones: once someone has opened a plant, the "Tap any plant" cue and the plants' glow have done their job)
+        const cue = document.getElementById('grow-tapcue');
+        if (cue) cue.classList.add('is-done');
+        svgEl.classList.add('is-explored');
         tipFor = d;
         tip.innerHTML = `<b class="gm-tip__name">${esc(p.name)}</b>` +
             `<span class="gm-tip__makes">${esc(p.makes)}${p.status === 'coming' ? ' · <i>coming</i>' : ''}</span>` +
