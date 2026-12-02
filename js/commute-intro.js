@@ -888,6 +888,8 @@
             section.classList.toggle('is-map', S.live);
             // The map's buttons fade in with it; until they're showing, keyboard focus skips them
             section.querySelectorAll('.ci-overlay').forEach(el => { el.inert = S.overlays < 0.5; });
+            // ...and so does the finished map's card (the county picker and the notes): Tab doesn't jump into it from the opening
+            section.querySelectorAll('.ci-step--map .ci-card').forEach(el => { el.inert = !S.live; });
             if ((m > 0.05 && m < 0.97) || !storyBegun()) tip.style.display = 'none';
         }
 
