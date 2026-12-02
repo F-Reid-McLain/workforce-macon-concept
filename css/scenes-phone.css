@@ -337,3 +337,4 @@ html.scenes #grow-intro-map.is-drawn:not(.is-explored) .gm-pin:not(.is-coming) .
 html.scenes #grow-intro-map .gm-hint { display: none; }   /* the pill below says it, larger */
 html.calm .map-tapcue__dot { animation: none; }
 html.calm #grow-intro-map.is-drawn:not(.is-explored) .gm-pin:not(.is-coming) .gm-factory { animation: none; }
+html.scenes .map-caption b { color: var(--ch-gold); font-weight: 700; }   /* the caption's stat */
