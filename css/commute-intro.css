@@ -268,9 +268,9 @@ body.ci-presenting .ci-present-hint { display: block; }
 @keyframes ci-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 .ci-skip { display: block; margin-top: 1.4rem; font-size: 0.82rem; color: #b8c3d3; }
 
-/* The page's section menu steps aside while the story is on screen */
+/* The page's section menu stays on the right through the story too, so readers can jump ahead
+   (it used to step aside while the story was on screen) */
 .page-jumpnav { transition: opacity 0.3s; }
-body.ci-on-screen .page-jumpnav { opacity: 0; pointer-events: none; }
 
 @media (max-width: 768px) {
     .ci-step { align-items: flex-end; padding: 0 0.75rem 6vh; }
@@ -341,3 +341,11 @@ html.ci-render .main-header, html.ci-render .page-jumpnav, html.ci-render .ci-st
 html.ci-render .ci-tip, html.ci-render .ci-present, html.ci-render .ci-present-hint, html.ci-render .ci-pulse, html.ci-render .ci-livekey,
 html.ci-render .ci-overlay, html.ci-render .ci-maplabels, html.ci-render .ci-hwylabels { display: none !important; }
 html.ci-render .ci { --ci-top: 0px !important; }
+
+/* Wide screens show the section rail on the right edge (css/chapters.css), through the story too:
+   the story's right-hand panels move in to leave it a lane */
+@media (min-width: 1321px) {
+    body.page-home .ci-hud, body.page-home .ci-pulse { right: 54px; }
+    body.page-home .ci-tools { right: 52px; }
+    body.page-home .ci-key { right: 48px; }
+}
