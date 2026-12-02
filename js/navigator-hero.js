@@ -2,10 +2,8 @@
    Shows off the ecosystem map in the page's banner:
    1. Build-in, once the banner is on screen: the hub appears, its six kinds of help
       sprout, then every organization blooms out along its link.
-   2. Tour: the caption then walks through the six kinds of help, naming a few
-      organizations in each, and loops while left alone.
-      Any click, key, scroll, touch or hover over the banner ends the tour; so does
-      filtering the programs below.
+   The caption under the title stays one steady line (js/navigator-finder.js writes it: the counts,
+   then "Lit up: …" once the finder below narrows things); there's no rotating tour.
    The map sits a little closer than a plain fit so its dots read at banner size.
    Off with reduced motion (the map simply appears) and in map-only embeds.
    Uses the map's globals from js/viz-engine.js (nodeSelection, linkSelection, svg,
@@ -17,16 +15,8 @@
     if (!hero) return;
     const reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!reduce) window.WFHeroReveal = true;   // the map engine leaves the reveal to us
-    const note = document.getElementById('minimap-note');
-    const DEFAULT_NOTE = note ? note.textContent : '';
     const CLOSER = 1.15;   // how much nearer than a plain fit the banner sits
-    const KINDS = {
-        'job-training': 'Job training & career services', 'colleges': 'Colleges & universities',
-        'community-dev': 'Community & economic development', 'k12-secondary': 'K-12 & career academies',
-        'special-population': 'Special populations & re-entry', 'faith-based': 'Faith-based & community',
-    };
-    const TOUR_ORDER = ['job-training', 'colleges', 'k12-secondary', 'community-dev', 'special-population', 'faith-based'];
-    const STEP = 4800;
+    const TOUR_ORDER = ['job-training', 'colleges', 'k12-secondary', 'community-dev', 'special-population', 'faith-based'];   // the order the kinds sprout in
 
     const mapSize = () => {
         const vb = (svg.attr('viewBox') || '').split(/\s+/).map(Number);
@@ -62,48 +52,11 @@
         setTimeout(done, 1250 + assets.length * 45 + 600);
     }
 
-    // ----- 2. Tour -----
-    let touring = false, stopped = false, timers = [];
-    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
-    function caption(kind) {
-        const orgs = workforceData.nodes.filter(d => d.type === 'asset' && d.category === kind);
-        const named = orgs.filter(d => !d.placeholder).slice(0, 2).map(d => d.name);
-        const incl = named.length === 2 ? `, including ${named[0]} and ${named[1]}` : named.length ? `, including ${named[0]}` : '';
-        return `${KINDS[kind] || kind}: ${orgs.length} organization${orgs.length === 1 ? '' : 's'}${incl}.`;
-    }
-    function tour(i = 0) {
-        if (stopped) return;
-        touring = true;
-        if (i >= TOUR_ORDER.length) {   // back to the general caption, then around again
-            if (note) note.textContent = DEFAULT_NOTE;
-            later(() => tour(0), 6500);
-            return;
-        }
-        const kind = TOUR_ORDER[i];
-        if (note) note.textContent = caption(kind);
-        later(() => tour(i + 1), STEP);
-    }
-    // quiet: the finder has taken over the map and its caption, so leave both alone
-    function stopTour(quiet) {
-        if (stopped) return;
-        stopped = true;
-        timers.forEach(clearTimeout); timers = [];
-        if (!touring) return;
-        touring = false;
-        if (!quiet && note) note.textContent = DEFAULT_NOTE;
-    }
-    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(ev => addEventListener(ev, e => { if (e.isTrusted) stopTour(false); }, { passive: true }));
-    hero.addEventListener('mouseenter', () => stopTour(false));
-    document.addEventListener('finder:update', e => {
-        const d = e.detail;
-        if (d.filtering || d.door !== 'training') stopTour(true);
-    });
-
     // The map re-fits itself after resizing and after the full-screen view closes; bring it closer again
     let rt;
-    const reSettle = () => { clearTimeout(rt); rt = setTimeout(() => { if (!touring) settle(500); }, 700); };
+    const reSettle = () => { clearTimeout(rt); rt = setTimeout(() => settle(500), 700); };
     addEventListener('resize', reSettle);
-    document.addEventListener('minimap:toggle', e => { if (!e.detail.open) reSettle(); else stopTour(false); });
+    document.addEventListener('minimap:toggle', e => { if (!e.detail.open) reSettle(); });
 
     // ----- Start: once the map is built and the banner is on screen -----
     document.addEventListener('viz:ready', () => {
@@ -112,7 +65,7 @@
         const io = new IntersectionObserver(entries => {
             if (!entries.some(e => e.isIntersecting)) return;
             io.disconnect();
-            buildIn(() => later(() => tour(0), 900));
+            buildIn(() => {});
         }, { threshold: 0.4 });
         io.observe(hero);
     }, { once: true });
