@@ -233,7 +233,7 @@
             <div class="ocard__text">
                 <h3 class="ocard__name">${esc(a.name)}</h3>
                 ${a.bestFor ? `<p class="ocard__best">${esc(a.bestFor)}</p>` : ''}
-                ${a.bestForWhy ? `<p class="ocard__why">${esc(a.bestForWhy)}</p>` : ''}
+                ${a.bestForWhy ? `<p class="ocard__why">“${esc(a.bestForWhy)}”</p>` : ''}
                 <p class="ocard__actions"><button type="button" class="ocard__more" data-org="${esc(id)}">Details</button>${a.website ? `<a href="${esc(a.website)}" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>` : ''}</p>
             </div>
         </article></li>`;

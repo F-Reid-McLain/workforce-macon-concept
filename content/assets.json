@@ -10,8 +10,7 @@
     "image": "assets/logos/mga new.jpg",
     "logoFit": "contain",
     "logoBg": "#623393",
-    "description": "Middle Georgia State University is a public University System of Georgia institution with its Macon campus along I-475 and additional campuses in Cochran, Dublin, Eastman, and Warner Robins, serving more than 8,000 students. MGA offers 70+ degree programs from the associate through doctoral level across schools including Business, Computing, Health Sciences, Aviation, and Education. It's home to Georgia's flagship School of Aviation — one of only nine U.S. institutions offering FAA-certified flight training, air traffic management, and aviation maintenance together — plus an ABET-accredited BS in Information Technology and an accredited nursing program. The Center for Career & Leadership Development runs the paid Knights@Work internship program and job-search support across the Macon, Cochran, and Eastman campuses.",
-    "impact": "MGA contributed more than $312 million to the regional economy in fiscal year 2024 and supported nearly 3,000 jobs through campus-related spending, with the largest share felt in Bibb County. Most graduates stay in Middle Georgia to work, feeding local employers in aviation, healthcare, IT, and business.",
+    "description": "Middle Georgia State University (MGA) is a leading public university in Georgia, committed to offering high-quality educational opportunities and fostering an engaged and welcoming community. … The University offers 70+ areas of study and degrees at the doctorate, master's, and bachelor's levels, along with select career-oriented associate's degrees and certificates. MGA is home to Georgia's flagship School of Aviation and stands at the forefront of aviation education.",
     "links": [
       {
         "label": "School of Aviation",
@@ -35,12 +34,18 @@
       }
     ],
     "website": "https://www.mga.edu/center-career-leadership-development/index.php",
-    "bestFor": "Four-year degrees in information technology",
-    "bestForWhy": "Computing and IT is its most-awarded field; it also runs Georgia's only public four-year aviation school (at its Eastman campus).",
+    "bestFor": "Four-year degrees, and Georgia's flagship aviation school",
+    "bestForWhy": "MGA is home to Georgia's flagship School of Aviation and stands at the forefront of aviation education.",
     "bestForNeed": "train",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.mga.edu/about/index.php"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "mercer": {
     "name": "Mercer University",
@@ -51,8 +56,7 @@
       "Career Services"
     ],
     "image": "assets/logos/mercer use with white backgroiund.png",
-    "description": "Mercer University is a private research university headquartered in Macon, with additional campuses in Atlanta, Savannah, and Columbus. Career-relevant professional schools based in or serving Macon include the School of Engineering (750+ students across biomedical, environmental, and electrical engineering), the AACSB-accredited Stetson-Hatcher School of Business, the School of Medicine (built around a rural-health mission dating to 1982), the School of Law (founded 1873), and the College of Health Professions. Mercer's Center for Career and Professional Development supports students and alumni with career pathway resources across 13 fields and on-campus career fairs.",
-    "impact": "Mercer reports 95% of students employed or in graduate school within six months of graduation, with its Macon-based medicine, law, engineering, and business schools feeding directly into the regional healthcare, legal, and technical workforce. The Mercer Innovation Center funds Macon-area startups and its College Hill Corridor initiative has driven neighborhood revitalization near campus.",
+    "description": "Mercer is consistently named a “best value” among national universities, combining exceptional education and career preparation at a relatively affordable price. … Our students learn from outstanding faculty in small-class environments at state-of-the-art facilities. They are trained in a variety of disciplines through rigorous academic programs at our 12 schools and colleges.",
     "links": [
       {
         "label": "School of Engineering",
@@ -81,12 +85,19 @@
       }
     ],
     "website": "https://career.mercer.edu/",
-    "bestFor": "Training doctors for Georgia",
-    "bestForWhy": "Its School of Medicine was founded in Macon in 1982 to supply physicians to rural and underserved Georgia; its engineering school is its other standout.",
+    "bestFor": "Degrees from 12 schools, including engineering, business, law, nursing and medicine",
+    "bestForWhy": "They are trained in a variety of disciplines through rigorous academic programs at our 12 schools and colleges.",
     "bestForNeed": "train",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.mercer.edu/",
+        "https://www.mercer.edu/academics/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "wesleyan": {
     "name": "Wesleyan College",
@@ -96,15 +107,21 @@
       "Economic Development"
     ],
     "image": "assets/logos/wesleyan college new.jpeg",
-    "description": "Wesleyan College is a private liberal arts college for women on a 200-acre campus in Macon. Founded in 1836 as Georgia Female College, it is the first college in the world chartered to grant degrees to women. It enrolls roughly 800 undergraduates from across the U.S. and about 20 countries, offering liberal arts majors, a nursing program, online degrees, and graduate programs including an MBA and M.Ed. Rather than narrow vocational training, Wesleyan pairs a broad liberal-arts curriculum with a four-year \"Here to Career Initiative\" that builds career-readiness checkpoints into every student's degree path.",
-    "impact": "Wesleyan's Center for Career Development connects current students and alumnae with employers and mentorship opportunities through the college's alumnae network, emphasizing career development and leadership as part of a Wesleyan education.",
+    "description": "Founded as the Georgia Female College on December 23, 1836, Wesleyan was the first college in the world chartered to grant degrees to women. … Wesleyan College's commitment to career preparation is demonstrated through our signature and unique Here to Career Initiative. Here to Career is a 4-year career development plan, combining curricular and co-curricular requirements with checkpoints along the way to help you prepare for when you leave Wesleyan.",
     "website": "https://www.wesleyancollege.edu/studentlife/career/career-development.cfm",
     "bestFor": "Liberal arts degrees for women, including nursing",
-    "bestForWhy": "A small women's college whose accredited BSN is its most direct path into a local job.",
+    "bestForWhy": "Wesleyan was the first college in the world chartered to grant degrees to women.",
     "bestForNeed": "train",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.wesleyancollege.edu/about/",
+        "https://www.wesleyancollege.edu/studentlife/career/career-development.cfm"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "central-ga-tech": {
     "name": "Central Georgia Technical College",
@@ -115,15 +132,21 @@
       "Career Services"
     ],
     "image": "assets/logos/central georgia technical college.svg",
-    "description": "Central Georgia Technical College is a public two-year college in the Technical College System of Georgia, headquartered in Warner Robins with a Macon campus serving Bibb County as part of an 11-county service area. It offers more than 200 degree, diploma, and certificate programs across five areas — Aerospace/Trade & Industry, Business & Computer Technologies, Health Sciences, Public Safety & Professional Services, and General Studies — to roughly 12,000 students annually. Beyond credit programs, CGTC runs Registered Apprenticeships, adult education (GED/HiSET, English literacy), a Quick Start customized-training division for employers, and two approved Prison Education Program sites.",
-    "impact": "CGTC's Economic Development Division delivered customized contract training to 267 companies in one recent year, logging more total training hours than any other college in the Technical College System of Georgia. CGTC has trained Bibb County workers directly for employers including a Bass Pro Shops distribution center and Freudenberg Texbond's local expansion, and delivers dual-enrollment instruction to Bibb County high schoolers.",
+    "description": "Central Georgia Technical College is a unit of the Technical College System of Georgia and serves the needs of Baldwin, Bibb, Crawford, Dooly, Houston, Jones, Monroe, Peach, Pulaski, Putnam, and Twiggs counties in Georgia. The College is a two-year public commuter college serving a diverse student body by offering traditional on-site and distance education academic programs and services, adult education, continuing education, and customized business and industry services.",
     "website": "https://www.centralgatech.edu/",
     "bestFor": "Hands-on technical training for trades, health and industry",
-    "bestForWhy": "Mechanic and repair technologies, welding and nursing are among its largest programs, alongside apprenticeships and Georgia Quick Start.",
+    "bestForWhy": "Central Georgia Technical College offers technical certificates of credit, diploma, and associate degree programs at multiple locations and through distance education instruction.",
     "bestForNeed": "train",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.centralgatech.edu/about-cgtc",
+        "https://www.centralgatech.edu/programs-of-study"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "hutchings": {
     "name": "W.S. Hutchings College & Career Academy",
@@ -134,15 +157,20 @@
       "Career Services"
     ],
     "image": "assets/logos/SPHutchings.jpg",
-    "description": "W.S. Hutchings College & Career Academy is a career-technical education academy within the Bibb County School District, serving students from across the district's high schools. It offers 22 career pathways spanning healthcare (phlebotomy, health science, sports medicine), skilled trades (welding, construction, automotive, aircraft), technology (cybersecurity, engineering, graphic design), and service industries (culinary arts, cosmetology), plus firefighting and teaching-as-a-profession tracks. Through a dual-enrollment partnership with Central Georgia Technical College, students can earn a technical certificate of credit and industry certifications — including Certified Nursing Assistant and EMT/EMR — while still in high school.",
-    "impact": "Bibb County's CTAE programs, anchored largely at Hutchings, posted a 99.21% graduation rate for the Class of 2021 — above both the district's overall rate and Georgia's statewide CTAE average — with district leaders crediting partnerships with the Macon-Bibb County Industrial Authority and the Greater Macon Chamber of Commerce for connecting students to local internships and jobs.",
+    "description": "Hutchings Academy has selected specific pathways for careers that are currently in high demand and puts students on a fast track to achieving their college and career goals. Students can be fully college or career ready with dual-enrollment courses and industry certifications available through Hutchings’ college partner, Central Georgia Technical College.",
     "website": "https://hutchings.bcsdk12.net/",
     "bestFor": "Career pathways for Bibb high schoolers",
-    "bestForWhy": "The district's career academy, where students earn college credit through dual enrollment and certifications such as nursing assistant and EMR.",
+    "bestForWhy": "Earn up to 30 college credits while still in high school",
     "bestForNeed": "youth",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://hutchings.bcsdk12.net/our-school"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "bibb-schools": {
     "name": "Bibb County School District",
@@ -153,15 +181,20 @@
       "Career Services"
     ],
     "image": "assets/logos/bibb county school new.jpg",
-    "description": "Bibb County School District is the public school system for Macon-Bibb County, serving more than 21,000 students across 38 schools, including specialty and magnet programs. The district provides one-to-one technology for every student and operates a dedicated Career, Technical and Agricultural Education (CTAE) department offering dual-enrollment courses and pathway coursework aligned to Georgia's CTAE framework, delivered both at comprehensive high schools and through the district's career academies. The CTAE division partners with outside organizations, including the PENCIL program, to connect classroom learning to local employers.",
-    "impact": "Bibb County's CTAE pathways achieved a 99.21% graduation rate for the Class of 2021, exceeding both the district's overall graduation rate and the state CTAE average, with the district crediting community partnerships for connecting students directly to local internships, employment, and enlistment pathways after graduation.",
+    "description": "Bibb County Board of Education Mission: Each student demonstrates strength of character and is prepared for post-secondary education and future career opportunities. Vision: To build citizens of character who are career and college ready for the community and for the nation.",
     "website": "https://www.bcsdk12.net/",
-    "bestFor": "Career pathways at every public high school",
-    "bestForWhy": "Over 30 career-technical pathways; its career-pathway students graduate at about 99%, far above the district overall.",
+    "bestFor": "Career pathways at public high schools",
+    "bestForWhy": "prepared for post-secondary education and future career opportunities",
     "bestForNeed": "youth",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.bcsdk12.net/departments/career-technical-and-agricultural-education"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "innovation-tech": {
     "name": "Macon-Bibb County Innovation & Technology Academy",
@@ -172,15 +205,20 @@
       "Career Services"
     ],
     "image": "assets/logos/bibb county innovation center new.png",
-    "description": "The Macon-Bibb County Innovation & Technology Academy is a career-technical education facility that opened in December 2024 as an extension of W.S. Hutchings College & Career Academy. It's a three-way partnership among the Bibb County School District, Macon-Bibb County government, and the Urban Development Authority. The Academy expands the district's existing robotics and AI/cybersecurity pathways and introduces full-year CTAE courses across five tracks — electric vehicles, advanced manufacturing, artificial intelligence, aviation, and cybersecurity — with the EV curriculum covering vehicle electronics, batteries, charging infrastructure, and renewable-energy integration.",
-    "impact": "As a workforce-focused extension of Hutchings, the Academy is designed to let Bibb County students pursue in-demand STEM and advanced-manufacturing careers immediately after high school or continue on to college.",
+    "description": "Students spend half of their school day at their respective high schools and the other half at ITA, where they learn how to operate advanced equipment and technology. At the same time, they have the opportunity to earn college credits through Central Georgia Technical College.",
     "website": "https://www.bcsdk12.net/departments/career-technical-and-agricultural-education",
-    "bestFor": "Future-tech courses for high schoolers",
-    "bestForWhy": "Opened December 2024 with year-long courses in electric vehicles, aviation, AI, cybersecurity and advanced manufacturing.",
+    "bestFor": "Advanced manufacturing training for high schoolers",
+    "bestForWhy": "the inaugural cohort of the Advanced Manufacturing Pathway (AMP) at the Bibb County School District’s Innovation and Technology Academy (ITA)",
     "bestForNeed": "youth",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.maconbibb.us/amplifying-our-students-future-students-train-for-careers-in-advanced-manufacturing/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "chamber": {
     "name": "Greater Macon Chamber of Commerce",
@@ -191,8 +229,7 @@
       "Youth"
     ],
     "image": "assets/logos/greater macon chamber .png",
-    "description": "The Greater Macon Chamber of Commerce is the region's business membership and advocacy organization, connecting employers, educational institutions, and government around economic growth in Macon-Bibb County. Workforce development is one of the Chamber's core strategic pillars, alongside events, business partnerships, and pro-business policy advocacy. The Chamber directly operates Greater Career Works, a free web-based career-navigation platform, and Choose Macon, a talent-attraction initiative. Its nonprofit arm, Forward Macon, funds longer-term workforce, talent-attraction, and neighborhood-revitalization initiatives on the Chamber's behalf.",
-    "impact": "Through Greater Career Works, the Chamber offers over 900 career cards covering high-demand local fields, free accounts for adults, school-issued access for Bibb County students, and job-posting tools for employers. The Chamber spearheaded the Workforce Asset Map and Greater Career Works, and serves as a hub for employer input on regional talent needs.",
+    "description": "The Greater Macon Chamber of Commerce exists to serve people by leveraging local business and industry investment to advance the economic prosperity of our region. As the most significant, organized voice of Macon-Bibb’s business community, we advocate for policies that promote growth, connect leaders and resources across sectors, and engage through programs that shape the region’s economy, workforce, and future.",
     "links": [
       {
         "label": "Greater Career Works",
@@ -217,11 +254,17 @@
     ],
     "website": "https://maconchamber.com/",
     "bestFor": "Connecting employers to the workforce system",
-    "bestForWhy": "The business network that convenes employers, schools and government, and runs Greater Career Works and Choose Macon.",
+    "bestForWhy": "the most significant, organized voice of Macon-Bibb’s business community",
     "bestForNeed": "employer",
     "doors": [
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://maconchamber.com/who-we-are/about-the-team/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "mbcia": {
     "name": "Macon-Bibb County Industrial Authority",
@@ -232,8 +275,7 @@
       "Adult Education"
     ],
     "image": "assets/logos/mbciauthority_logo.jpeg",
-    "description": "The Macon-Bibb County Industrial Authority is the county's lead economic development agency, established in 1962 and governed by a board that includes the Mayor of Macon-Bibb County. It recruits and expands businesses in five targeted sectors — aerospace, food processing, warehousing & distribution, automotive, and advanced manufacturing — and holds accreditation from the International Economic Development Council. For workforce needs, MBCIA connects expanding and relocating companies to Georgia Quick Start, the state's no-cost customized industry training program, and to Central Georgia Technical College.",
-    "impact": "Since 2017, MBCIA reports more than 5,300 jobs created or retained and over $3.2 billion in private investment in Macon-Bibb, with recruited employers including Amazon, Embraer, Graphic Packaging International, Kumho Tire, and Tractor Supply Company. MBCIA, Robins Air Force Base, and CGTC have jointly launched an aviation workforce training center at the former Boeing facility at Middle Georgia Regional Airport.",
+    "description": "The Macon-Bibb County Industrial Authority (MBCIA) is the lead agency for attracting new business investment, encouraging the expansion of existing industries and improving the quality of life in the Macon-Bibb County area. … The Act charged MBCIA with the responsibility of creating jobs and increasing the tax base of Macon-Bibb County.",
     "links": [
       {
         "label": "MBCIA Workforce Page",
@@ -248,11 +290,17 @@
     ],
     "website": "https://mbcia.com/",
     "bestFor": "Bringing new employers and expansions to Macon-Bibb",
-    "bestForWhy": "The county's lead recruiter of industry: 30 active projects worth $4.6 billion in FY25, including Irving Tissue and First Quality.",
+    "bestForWhy": "the lead agency for attracting new business investment, encouraging the expansion of existing industries",
     "bestForNeed": "employer",
     "doors": [
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://mbcia.com/about/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "choose-macon": {
     "name": "Choose Macon Initiative",
@@ -263,8 +311,7 @@
       "Youth"
     ],
     "image": "assets/logos/Choose Macon .jpeg",
-    "description": "Choose Macon is a talent-attraction initiative of the Greater Macon Chamber of Commerce, funded by the Peyton Anderson Foundation, that markets Macon-Bibb as a relocation and career destination. The site organizes career content by industry — aerospace & defense, advanced manufacturing, transportation & logistics, health & life sciences, automotive, information technology, and electrical engineering — and features a job board, employer spotlights, and a directory of major local employers. It also promotes Georgia's HOPE and Zell Miller Scholarships as tools for retaining local graduates, and provides resources for military and veteran transition and entrepreneurship.",
-    "impact": "Choose Macon's Reskilling & Upskilling page directly connects workers to the region's training network — WorkSource Middle Georgia, Greater Career Works, Central Georgia Technical College, Mercer, Wesleyan, and Middle Georgia State — positioning it as a coordination point across the region's workforce and education providers.",
+    "description": "Choose Macon is an initiative of the Greater Macon Chamber of Commerce funded by the Peyton Anderson Foundation. … Macon blends history and innovation, offering a unique community rich in culture and Southern charm. With a vibrant arts scene, diverse job opportunities, and welcoming neighborhoods, Macon is the ideal place to live, work, and play. … Find resources to local job opportunities with local industries and employers large and small.",
     "links": [
       {
         "label": "Find a Job",
@@ -289,12 +336,18 @@
     ],
     "website": "https://choosemacon.com/",
     "bestFor": "Attracting talent to move to Macon",
-    "bestForWhy": "The Chamber's campaign that markets Macon to job seekers, with a daily-updated local job board.",
+    "bestForWhy": "Find resources to local job opportunities with local industries and employers large and small.",
     "bestForNeed": "job",
     "doors": [
       "employers",
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://choosemacon.com/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "library": {
     "name": "Middle Georgia Regional Library",
@@ -305,8 +358,7 @@
       "Technology"
     ],
     "image": "assets/logos/middle georgia regional library .png",
-    "description": "Middle Georgia Regional Library is the multi-county public library system serving Baldwin, Bibb, Crawford, Jones, Macon, Twiggs, and Wilkinson counties, headquartered at Washington Memorial Library in downtown Macon. Its Business and Nonprofit Center (BANC) gives free public access to paid research databases — including Data Axle/ReferenceUSA and Candid/GuideStar funding search — plus one-on-one appointments with a BANC librarian for grant research and business planning. Separately, the library runs free computer classes, including a dedicated Resume and Job Search course, digital-literacy training, and a \"Book-a-Librarian\" one-on-one tech-help service.",
-    "impact": "BANC currently runs a Knight Foundation-funded Board Diversity Workshop series for nonprofit board members, and AT&T-supported digital literacy workshops extend free tech training further into the community — lowering the cost of gaining job-ready computer and business skills for Macon-Bibb residents.",
+    "description": "Our free computer classes are taught by library staff and community members trained in basic and advanced computer programs. Students learn through hands-on experience in the computer labs at participating libraries. … The purpose of the Business and Nonprofit Center (BANC) Collection housed at Washington Memorial Library is to provide information and support necessary for local businesses and nonprofit agencies to grow from start to finish.",
     "links": [
       {
         "label": "Business and Nonprofit Center",
@@ -320,12 +372,19 @@
       }
     ],
     "website": "https://bibblib.org/",
-    "bestFor": "Free computer and job-search help",
-    "bestForWhy": "Near-daily free computer and resume classes and job fairs, plus business and nonprofit research help at its BANC.",
+    "bestFor": "Free computer classes, and business and nonprofit research help",
+    "bestForWhy": "Our free computer classes are taught by library staff and community members trained in basic and advanced computer programs.",
     "bestForNeed": "job",
     "doors": [
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://bibblib.org/services/computer___internet_access/computer_classes.php",
+        "https://bibblib.org/services/business_nonprofit_center/index.php"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "newtown": {
     "name": "NewTown Macon",
@@ -336,8 +395,7 @@
       "Youth"
     ],
     "image": "assets/logos/newtown macon .png",
-    "description": "NewTown Macon is a downtown revitalization nonprofit that invests in local people, businesses, and real estate in Downtown Macon. It runs several structured programs, including the Entrepreneur's Academy (business coaching for launching and sustaining downtown enterprises), a Marketing Academy, and a Developer's Academy real-estate bootcamp, alongside the Downtown Diversity Initiative supporting a more diverse pool of downtown business owners. It also directly finances businesses and property redevelopment through NewTown Loans, manages the Downtown Business Improvement District and Main Street Macon program, and maintains the Ocmulgee Heritage Trail.",
-    "impact": "By combining direct small-business and real-estate lending with entrepreneurship training and affordable coworking space, NewTown Macon supports new business formation and downtown employment — contributing to the quality-of-place factors that help the region attract and retain professionals.",
+    "description": "NewTown Macon is a lifeline for real estate developers, entrepreneurs, and small business owners in Macon. As Middle Georgia’s only Community Development Financial Institution (CDFI), we offer commercial and residential real estate loans, small business loans, and provide coaching, training, and resources to help our clients succeed.",
     "links": [
       {
         "label": "Entrepreneur's Academy",
@@ -361,12 +419,19 @@
       }
     ],
     "website": "https://newtownmacon.com/",
-    "bestFor": "Starting a business downtown",
-    "bestForWhy": "Its Entrepreneur's Academy and NewTown Loans ($23 million portfolio, mostly to startups) are its core.",
+    "bestFor": "Small business loans and the Entrepreneur's Academy",
+    "bestForWhy": "a comprehensive training program designed for aspiring and growth-oriented entrepreneurs",
     "bestForNeed": "employer",
     "doors": [
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://newtownmacon.com/loans/why-our-loan-program/",
+        "https://newtownmacon.com/business-resources/entrepreneurs-academy/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "mgrc": {
     "name": "Middle Georgia Regional Commission",
@@ -378,8 +443,7 @@
     ],
     "image": "assets/logos/mgrc.png",
     "logoFit": "contain",
-    "description": "The Middle Georgia Regional Commission is a regional planning and economic development agency serving an 11-county area including Macon-Bibb. Beyond general planning, GIS, transportation, and Area Agency on Aging services, MGRC's Workforce Development staff serve as fiscal agent and staff support for the Macon-Bibb Workforce Development Board, the federally designated WIOA Local Area 10. In that role, MGRC issues and manages the contracts that deliver federally funded career services, case management, and youth programs locally, including a contract with Paxen Learning Corporation to deliver the Career Pathways program for young adults.",
-    "impact": "MGRC directly administers WIOA federal workforce funding for Macon-Bibb County, putting it in the position of contracting and overseeing the career-services and youth-workforce providers that operate on the ground in the community.",
+    "description": "The Regional Commission supports member governments and local economic development agencies by providing demographic information requested by prospects; meeting with prospects; mapping available properties and buildings; structuring deals; assisting with the industrial site certification process; serving as a liaison between federal, state, and local economic development resources; and assisting with site selection and development.",
     "links": [
       {
         "label": "Workforce Development News",
@@ -388,13 +452,20 @@
       }
     ],
     "website": "https://www.middlegeorgiarc.org/",
-    "bestFor": "Federal job-training funds for Macon-Bibb residents",
-    "bestForWhy": "Administers Macon-Bibb's own federal workforce area (WIOA Area 10, WorkSource Macon-Bibb), which pays for training and youth programs.",
+    "bestFor": "Regional planning and economic development support",
+    "bestForWhy": "We are Committed to serving the local governments in Middle Georgia since 1965.",
     "bestForNeed": "train",
     "doors": [
       "support",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.middlegeorgiarc.org/economic-development/",
+        "https://www.middlegeorgiarc.org/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "ga-dol": {
     "name": "Georgia Department of Labor",
@@ -405,16 +476,22 @@
       "Economic Development"
     ],
     "image": "assets/logos/georgia_department_of_labor_logo.jpeg",
-    "description": "The Georgia Department of Labor operates a state-run career center in Macon serving Bibb, Jones, Monroe, and Twiggs counties. Through its statewide network of career centers, GDOL provides job search assistance, labor market information, and unemployment insurance claims processing and orientation. Each career center has dedicated veteran program staff to assist with employment transition, credentialing military experience, and connecting veterans to state and federal benefits, and the department points individuals to partner agencies such as the Georgia Vocational Rehabilitation Agency for vocational rehabilitation support.",
-    "impact": "The Macon Career Center is the primary public access point for Bibb-area residents filing unemployment claims and searching for work, and it's staffed with veteran-specific representatives to help military-connected jobseekers in Middle Georgia find employment.",
+    "description": "We’re here for all of Georgia, helping to create an environment where workers and employers can thrive, together. … To receive unemployment benefits, all eligible individuals must register with WorkSource Georgia for Employment Services. … We have career centers across Georgia ready to assist you.",
     "website": "https://dol.georgia.gov/locations/macon",
-    "bestFor": "Unemployment claims and job-search help",
-    "bestForWhy": "The state career center on Mercer University Drive, serving Bibb, Jones, Monroe and Twiggs counties, with dedicated veterans staff.",
+    "bestFor": "Unemployment claims and the Macon Career Center",
+    "bestForWhy": "Macon Career Center Serves: Bibb, Jones, Monroe, and Twiggs",
     "bestForNeed": "job",
     "doors": [
       "support",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://dol.georgia.gov/",
+        "https://dol.georgia.gov/locations/macon"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "goodwill": {
     "name": "Goodwill Industries of Middle Georgia",
@@ -425,13 +502,12 @@
       "Trades"
     ],
     "image": "assets/logos/Goodwill-Logo new.png",
-    "description": "Goodwill Industries of Middle Georgia & the CSRA is a nonprofit operating a career campus in Macon that combines direct education and training with job-connection services. Current training offerings include GED preparation, ESL classes, and short-term certificate programs such as Phlebotomy Technician, EKG Technician, Certified Medical Administrative Assistant, and Forklift Operator, plus pre-apprentice construction trades training. Its Career Services team provides job leads, resume writing, and interview preparation, while Goodwill also wholly owns Helms College, an accredited nonprofit career college with a Macon campus offering HVAC/R, Electrical, Medical Assistant, and Retail Operations Management programs.",
-    "impact": "Over the last five years, Goodwill of Middle Georgia & the CSRA reports placing more than 30,800 people into competitive employment and serving over 81,000 individuals across its 35-county service territory, generating an estimated $889 million in regional economic impact. Helms College reports an 81% completion rate and 81% graduate placement rate.",
+    "description": "Goodwill Career Education is an arm of Goodwill Industries of Middle Georgia, Inc. that provides educational and training programs to those seeking “a hand-up” in the career world. … Funded by merchandise sales in Goodwill’s retail training stores, our Job Connection-Career Center services are provided at no cost to job seekers. … Goodwill also has a well-established Workforce Development division with a diverse menu of state and federally funded programs to serve specific populations based on uniquely identifiable barriers.",
     "links": [
       {
         "label": "Helms College",
         "url": "https://www.helms.edu/",
-        "description": "Goodwill's accredited nonprofit career college, with a Macon campus offering HVAC/R, Electrical, Medical Assistant, and Retail Operations Management programs."
+        "description": "the career college sponsored by Goodwill of Middle Georgia and the CSRA"
       },
       {
         "label": "Career Services",
@@ -445,33 +521,47 @@
       }
     ],
     "website": "https://www.goodwillworks.org/",
-    "bestFor": "Short-term job certificates and Helms College",
-    "bestForWhy": "Weeks-long credentials (phlebotomy, EKG, forklift) and accredited Helms College diplomas; 1,699 Helms graduates to date.",
+    "bestFor": "Free career centers, short courses, Helms College and job programs for people facing barriers",
+    "bestForWhy": "Goodwill proudly works to empower people with disabilities, transitioning U.S. veterans, returning citizens, older workers, at risk youth, and others with employment barriers",
     "bestForNeed": "train",
     "doors": [
       "training",
       "support"
-    ]
-  },
-  "eckerd": {
-    "name": "Eckerd Connects, Paxen Youth Program",
-    "category": "job-training",
-    "tags": [
-      "Youth",
-      "Adult Education",
-      "Career Services"
     ],
-    "image": "assets/logos/Eckerd Connects new.jpeg",
-    "description": "Eckerd Connects | Paxen operates in Macon as a workforce development provider for out-of-school young adults ages 16–24 who face a barrier to employment or postsecondary enrollment. The program delivers Career Pathways training and transitional services, including GED preparation, job-readiness training, and industry certifications through on-the-job training. Participants receive individualized employment plans, career counseling, and follow-up support aimed at job placement, plus paid internships and work experience. Eckerd Connects is a national nonprofit; the Macon site operates through its Georgia-based Paxen program, which formally affiliated with Eckerd in 2019.",
-    "impact": "The program targets Macon-area youth ages 16–24 with employment barriers, connecting them to GED completion, industry credentialing, and job placement through individualized coaching and paid work experience.",
-    "website": "https://eckerd.org/jobs-training/ga-middlega/",
-    "bestFor": "GED plus job training for young adults out of school",
-    "bestForWhy": "The local WIOA youth provider for ages 16 to 24: GED prep, certifications, paid work experience and placement.",
-    "bestForNeed": "youth",
+    "source": {
+      "pages": [
+        "https://www.goodwillworks.org/careers-and-education/career-services/",
+        "https://www.goodwillworks.org/careers-education/education/"
+      ],
+      "checked": "2026-12-02"
+    }
+  },
+  "helms": {
+    "name": "Helms College",
+    "category": "colleges",
+    "tags": [
+      "Culinary",
+      "Healthcare",
+      "Trades"
+    ],
+    "image": "assets/logos/helms-college.png",
+    "logoFit": "contain",
+    "description": "Helms College is a private, nonprofit institution of higher learning that offers educational programs to a diverse student population at diploma and associate degree levels in a variety of career fields. … At Helms College’s Macon campus, we are committed to providing career-focused education that prepares students for success in growing industries. Our programs offer hands-on training, industry-experienced instructors, and real-world learning opportunities in fields such as culinary arts and HVAC/R.",
+    "website": "https://www.helms.edu/",
+    "bestFor": "Career diplomas and degrees in culinary arts, HVAC/R and medical assisting",
+    "bestForWhy": "the career college sponsored by Goodwill of Middle Georgia and the CSRA",
+    "bestForNeed": "train",
     "doors": [
-      "training",
-      "support"
-    ]
+      "training"
+    ],
+    "source": {
+      "pages": [
+        "https://www.helms.edu/about/",
+        "https://www.helms.edu/about/macon-campus/",
+        "https://www.helms.edu/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "ibew": {
     "name": "IBEW Local 1316",
@@ -483,8 +573,7 @@
     ],
     "image": "assets/logos/ibew.webp",
     "logoFit": "contain",
-    "description": "IBEW Local 1316, based in Macon, represents electrical workers across Middle Georgia and operates a registered apprenticeship in partnership with the Macon Electrical Training Center and the Electrical Training Alliance. The program is tuition-free, with apprentices paid wages from day one that increase on a set schedule, plus health benefits and pension contributions during training. To apply, candidates submit an application along with proof of a high school diploma or GED and a transcript showing one year of algebra, then sit for a proctored aptitude exam. Local 1316 has worked on major regional projects including hospitals, data centers, schools, and manufacturing facilities.",
-    "impact": "The apprenticeship is a direct, no-cost pathway into the electrical trade for Middle Georgia residents, combining paid on-the-job work with classroom instruction at the Macon Electrical Training Center — no student debt required.",
+    "description": "The Macon Electrical Joint Apprenticeship Training Center program provides a path to learn the electrical trade through apprenticeship training. … The apprenticeship is tuition free! No student debt! Earn while you learn! Apprentices get paid from DAY ONE! Increasing wage benefits...yearly! Long-term Job security! Quality health benefits! Immediate contributions to your pension!",
     "links": [
       {
         "label": "Apprenticeship Program",
@@ -499,12 +588,19 @@
     ],
     "website": "https://www.ibew1316.org/",
     "bestFor": "Paid electrician apprenticeship",
-    "bestForWhy": "Tuition-free: apprentices earn wages from day one, with benefits, while training at the Macon Electrical Training Center.",
+    "bestForWhy": "The apprenticeship is tuition free! No student debt! Earn while you learn! Apprentices get paid from DAY ONE!",
     "bestForNeed": "train",
     "doors": [
       "training",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://ibew1316.org/apprenticeship",
+        "https://www.maconetc.org/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "job-corps": {
     "name": "Job Corps Admissions Office",
@@ -515,15 +611,20 @@
       "Healthcare"
     ],
     "image": "assets/logos/job corps.svg",
-    "description": "Job Corps is the nation's largest free residential career training and education program for low-income young adults ages 16–24, operating 120+ campuses nationwide with training in more than 100 occupational areas across 10 industries including healthcare, construction, and manufacturing. Students receive free housing, meals, basic medical care, and a living allowance while earning a high school diploma or equivalent alongside vocational credentials. Macon has a dedicated Job Corps Outreach, Admissions and Career Transition Services office that handles local recruitment into regional residential centers and provides career transition support to help graduates find jobs back in their home community.",
-    "impact": "The Macon office serves as the local recruitment and reintegration point for Middle Georgia youth entering Job Corps' residential trade training, and assists graduates returning to Macon-Bibb with job placement after they complete the program.",
+    "description": "Job Corps is the nation’s largest free, residential career training and education program for low-income young adults ages 16 through 24. By offering hands-on training in fields like manufacturing, health care, technology and construction, we prepare students for lifelong careers in the industries that power America. … You’ll also receive everyday staples AND a supportive community. All at no cost to you.",
     "website": "https://www.jobcorps.gov/",
     "bestFor": "Free live-in career training for ages 16 to 24",
-    "bestForWhy": "Housing, meals, a diploma and a trade at no cost; centers reopened to new students after the 2025 shutdown was blocked.",
+    "bestForWhy": "Job Corps is the nation’s largest free, residential career training and education program for low-income young adults ages 16 through 24.",
     "bestForNeed": "youth",
     "doors": [
       "training"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.jobcorps.gov/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "arc-macon": {
     "name": "The Arc Macon",
@@ -534,8 +635,7 @@
       "Economic Development"
     ],
     "image": "assets/logos/ArcLogo_Color_Rev_PNG_WEB.png",
-    "description": "The Arc Macon is the official local chapter of The Arc of the United States, serving people with intellectual and developmental disabilities across residential living, day support, community integration, and supported employment. Its Supported Employment program, launched in 1998, provides job coaching, job analysis, and job development to help participants obtain and keep community jobs. The Arc Macon states it became the first Customized Employment Provider in Central Georgia through the Georgia Vocational Rehabilitation Agency.",
-    "impact": "The Arc Macon's Supported Employment program currently has individuals working in the community through active partnerships with local employers including Burger King, Kroger, Wendy's, and YKK, with ongoing outreach to grow that number of placements.",
+    "description": "In 1998, The Arc Macon began providing supported employment services in response to the many requests of the people we support to have real jobs in the community. A variety of services are offered to persons with developmental disabilities including job coaching, job analysis, and job development.",
     "links": [
       {
         "label": "Supported Employment Program",
@@ -545,11 +645,17 @@
     ],
     "website": "https://www.thearcmacon.org/",
     "bestFor": "Job coaching for adults with developmental disabilities",
-    "bestForWhy": "Supported employment since 1998, and the first Customized Employment Provider in Central Georgia.",
+    "bestForWhy": "A variety of services are offered to persons with developmental disabilities including job coaching, job analysis, and job development.",
     "bestForNeed": "support",
     "doors": [
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://thearcmacon.org/supported-employment"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "greater-career-works": {
     "name": "Greater Career Works",
@@ -560,16 +666,21 @@
       "Youth"
     ],
     "image": "assets/logos/greater career works new.png",
-    "description": "Greater Career Works is a free, web-based career navigation platform developed and operated by the Greater Macon Chamber of Commerce, serving students, job seekers, and employers across Central Georgia. The platform's centerpiece is a library of 900+ \"career cards\" covering high-demand occupations, each including short videos, job descriptions, salary data, required skills, and links to local training programs. Students can log in through school-issued accounts, while adults can create free accounts directly on the site; employers can build company profiles, post jobs, and track applicants.",
-    "impact": "Operated by the Chamber specifically for Central Georgia, the platform gives Bibb County-area students and adult job seekers direct access to local salary and training data, while giving area employers a no-cost channel to post openings and recruit regional talent.",
+    "description": "Greater Career Works is a free, web-based platform developed by the Greater Macon Chamber of Commerce to strengthen the region’s workforce pipeline. Designed to serve a broad audience, the platform offers tools for career exploration, job matching, and aligning training with in-demand skills.",
     "website": "https://www.greatercareerworks.org/",
     "bestFor": "Exploring careers online",
-    "bestForWhy": "A free library of 900+ short video \"career cards\" with local pay, skills and training links.",
+    "bestForWhy": "With over 900 career cards focused on high-demand fields, users can access video content, job descriptions, salary data, skill requirements, and local training opportunities.",
     "bestForNeed": "job",
     "doors": [
       "support",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://maconchamber.com/what-we-do/workforce/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "worksource": {
     "name": "WorkSource Middle Georgia",
@@ -580,8 +691,7 @@
       "Adult Education"
     ],
     "image": "assets/logos/workforce ga new.jpg",
-    "description": "WorkSource Middle Georgia is the federally funded Workforce Innovation and Opportunity Act (WIOA) workforce area for the ten counties around Macon-Bibb (Baldwin, Crawford, Houston, Jones, Monroe, Peach, Pulaski, Putnam, Twiggs and Wilkinson), administered by the Middle Georgia Consortium, which has operated in the region since 1974. It provides career services including job search assistance, resume help, and career/aptitude testing to all job seekers, and funds tuition, fees, and on-the-job training for individuals who qualify as WIOA-eligible Adults or Dislocated Workers. The organization also runs youth employment programs for ages 16–24 and offers employer-facing services including recruiting support, the Work Opportunity Tax Credit, and Rapid Response assistance during layoffs. Populations specifically served include veterans, people with disabilities, ex-offenders, and migrant/seasonal farm workers. Macon-Bibb residents are served by their own WIOA area, WorkSource Macon-Bibb, through the Middle Georgia Regional Commission.",
-    "impact": "WorkSource Middle Georgia has operated in the region for nearly 50 years, paying tuition and fees for qualifying Macon-Bibb residents pursuing vocational training and connecting them with career coaching through dedicated Career Facilitators.",
+    "description": "WorkSource Middle Georgia connects job seekers with career opportunities across Middle Georgia by providing them with access to career services, education, and job training. We work to present employers with a pool of skilled local workers to help them expand their teams. … Baldwin County government serves as our fiscal agent and receives federal funding to support workforce development in our local area which includes Baldwin, Crawford, Houston, Jones, Macon-Bibb, Monroe, Peach, Pulaski, Putnam, Twiggs and Wilkinson counties.",
     "links": [
       {
         "label": "For Job Seekers",
@@ -600,13 +710,19 @@
       }
     ],
     "website": "https://middlegaworks.com/",
-    "bestFor": "Federal job-training funds for the counties around Macon-Bibb",
-    "bestForWhy": "The WIOA workforce area for the ten surrounding counties; Macon-Bibb residents are served by WorkSource Macon-Bibb instead.",
+    "bestFor": "Federal job-training help for Macon-Bibb and ten nearby counties",
+    "bestForWhy": "WorkSource Middle Georgia connects job seekers with career opportunities across Middle Georgia by providing them with access to career services, education, and job training.",
     "bestForNeed": "train",
     "doors": [
       "support",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://middlegaworks.com/about/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "gvra": {
     "name": "Georgia Vocational Rehabilitation Agency",
@@ -616,15 +732,20 @@
       "Career Services"
     ],
     "image": "assets/logos/GVRA.png",
-    "description": "The Georgia Vocational Rehabilitation Agency helps Georgians with disabilities prepare for, obtain, and retain employment. Core services include vocational evaluation and counseling, job coaching, placement and on-the-job training, assistive technology assessment and devices, workplace and home modifications, supported and customized employment, self-employment assistance, and funding for post-secondary training and education. To qualify, an applicant must have a physical or mental impairment that is a substantial impediment to employment and be expected to benefit toward achieving competitive integrated employment. GVRA also offers free ADA workplace evaluations to employers through its Business Services team.",
-    "impact": "GVRA maintains a local Vocational Rehabilitation office in Macon, giving Macon-Bibb residents with disabilities direct, local access to counseling, job coaching, and assistive technology services close to home.",
+    "description": "Georgia Vocational Rehabilitation Agency (GVRA)’s core mission is to help people with disabilities find and maintain employment. … The GVRA’s Vocational Rehabilitation (VR) program’s primary goal is to assist people with disabilities in making informed choices concerning their careers so that they can become successfully employed long term.",
     "website": "https://gvs.georgia.gov/",
     "bestFor": "Job training and support for people with disabilities",
-    "bestForWhy": "The state agency that funds training, job coaching, assistive technology and placement for eligible Georgians.",
+    "bestForWhy": "Georgia Vocational Rehabilitation Agency (GVRA)’s core mission is to help people with disabilities find and maintain employment.",
     "bestForNeed": "support",
     "doors": [
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://gvs.georgia.gov/vocational-rehabilitation"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "adult-ed": {
     "name": "Adult Education Programs",
@@ -635,8 +756,7 @@
       "Economic Development"
     ],
     "image": "assets/logos/central georgia technical college.svg",
-    "description": "Central Georgia Technical College's Adult Education Division provides free instruction to help adult learners in the college's service region build the academic and foundational skills needed for today's workforce. Programs include GED and HiSET high-school-equivalency test preparation, the Career+ High School Diploma pathway, Integrated Education and Training that combines adult basic education with occupational skills training, and an English Literacy and Civics Education program for non-native English speakers. Out-of-school youth ages 16–24 pursuing a GED or HiSET can access WIOA funding and support services, including career counseling, transportation stipends, and tuition assistance, through the college's WIOA program in partnership with WorkSource Georgia.",
-    "impact": "Central Georgia Technical College's Adult Education division serves adult learners across its multi-county district, which includes Bibb County, giving Macon-area residents without a high school credential a free path to a GED or HiSET and, through Integrated Education and Training, direct pairing of that credential with technical career training.",
+    "description": "The mission of the Adult Education Division is to allow adult learners in Central Georgia to develop the essential skills needed to thrive in today’s global workforce earning a sustaining wage by earning a high school equivalence or diploma. This includes a focus on enhancing reading, writing, and math abilities, English language proficiency, and preparing for their High School Equivalency (GED® and HiSET®) Tests and Career Plus High School Diploma.",
     "links": [
       {
         "label": "Adult Education Home",
@@ -650,32 +770,18 @@
       }
     ],
     "website": "https://www.centralgatech.edu/adult-education",
-    "bestFor": "Free GED, HiSET and English classes",
-    "bestForWhy": "Central Georgia Tech's free adult education, including a career-focused high school diploma path.",
+    "bestFor": "GED, HiSET and English classes",
+    "bestForWhy": "preparing for their High School Equivalency (GED® and HiSET®) Tests and Career Plus High School Diploma",
     "bestForNeed": "ged",
     "doors": [
       "training"
-    ]
-  },
-  "workforce-dev": {
-    "name": "Macon-Bibb County Office of Workforce Development",
-    "category": "job-training",
-    "tags": [
-      "Reentry",
-      "Career Services",
-      "Adult Education"
     ],
-    "image": "assets/logos/MBC-Color-Seal-150x150.png",
-    "description": "The Macon-Bibb County Office of Workforce Development is a local-government division that runs job-training initiatives in partnership with Central Georgia Technical College, aimed at reducing barriers to employment for county residents. Its flagship program, E3 Career Jumpstart, is a free four-week course funded through the Middle Georgia Regional Commission that trains participants for entry-level positions in advanced manufacturing and warehousing, covering soft skills, job readiness, and financial literacy, and culminating in CGTC credentials including Forklift Operations and a National Career Readiness Certificate. The office also runs an Accelerated Opportunity Program, letting participants earn a GED and an industry certification simultaneously in fields such as welding and industrial maintenance.",
-    "impact": "The office specifically serves Macon-Bibb County residents, with a stated focus on helping ex-offenders and people experiencing poverty gain trades training and education to become self-sufficient, holding free weekly information sessions about E3 Career Jumpstart.",
-    "website": "https://www.maconbibb.us/workforcetrainingprograms/",
-    "bestFor": "A quick start into warehouse and manufacturing jobs",
-    "bestForWhy": "E3 Career Jumpstart: four weeks, free, ending in Central Georgia Tech credentials such as forklift.",
-    "bestForNeed": "job",
-    "doors": [
-      "training",
-      "support"
-    ]
+    "source": {
+      "pages": [
+        "https://www.centralgatech.edu/adult-education"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "salvation-army": {
     "name": "The Salvation Army of Macon",
@@ -686,8 +792,7 @@
       "Reentry"
     ],
     "image": "assets/logos/salvation army.png",
-    "description": "The Salvation Army of Macon Corps operates emergency and bridge-housing shelter facilities in Macon serving a five-county area, with separate housing tracks for single men, women and children, and veterans. In January 2024, the Macon Corps partnered with Goodwill Industries of Middle Georgia's workforce-training division, Helms Career Education, to launch a job-training initiative for shelter residents and other clients who hold at least a high school diploma. The program pairs roughly 90 days of intensive career coaching with six-to-eight-week certification courses in high-demand fields such as EKG technician, medical administrative assistant, forklift operator, and logistics technician.",
-    "impact": "Through the Helms Career Education partnership, the Macon Corps connects shelter residents and other low-income Middle Georgians to fast-track certifications in healthcare, logistics, and skilled trades, aiming to move participants from shelter into stable, living-wage jobs with local employers.",
+    "description": "The Salvation Army is partnering with Goodwill Industries of Middle Georgia, Inc. (GIMG) and Helms Career Education on a first-of-its kind endeavor in Macon, Georgia. The organizations are joining forces in their mission to lift individuals out of poverty and homelessness by breaking down systematic barriers to employment and opening access to meaningful work opportunities.",
     "links": [
       {
         "label": "Macon Shelter Services",
@@ -700,13 +805,19 @@
         "description": "Goodwill's workforce-training division, partnering with the Macon Corps on shelter-resident job training."
       }
     ],
-    "website": "https://southernusa.salvationarmy.org/macon/",
-    "bestFor": "Emergency shelter, with job training through Helms",
-    "bestForWhy": "Shelter for men, women, children and veterans, plus a free six-to-eight-week certificate program with Goodwill's Helms.",
+    "website": "https://www.salvationarmyusa.org/usa-southern-territory/georgia/central-georgia/",
+    "bestFor": "Job training with Goodwill and Helms for people facing homelessness",
+    "bestForWhy": "joining forces in their mission to lift individuals out of poverty and homelessness by breaking down systematic barriers to employment",
     "bestForNeed": "support",
     "doors": [
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://www.salvationarmyusa.org/stories/goodwill-and-the-salvation-army-join-forces-in-macon-georgia/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "rescue-mission": {
     "name": "Rescue Mission of Middle Georgia",
@@ -717,33 +828,20 @@
       "Career Services"
     ],
     "image": "assets/logos/rescue mission of ga.png",
-    "description": "Rescue Mission of Middle Georgia has operated in Macon since 1952 as a faith-based residential recovery program for adults facing addiction, homelessness, and other life-challenging circumstances. Its core offering is a 12-month, Bible-based Life-Recovery Program run separately for men and for women, combining counseling, life-skills classes, daily work-therapy assignments, and mentoring. Residents receive housing and meals for the full year while progressing through the program, which is aimed at helping participants secure employment and move toward stable, independent living.",
-    "impact": "The Mission provides year-round residential shelter, meals, and structured work-therapy assignments to men and women recovering from addiction and homelessness in the Macon area, using supervised work responsibilities as preparation for paid employment after graduation.",
+    "description": "The Men’s Life-Recovery Program integrates recovery care with intense spiritual development. … The life-recovery program is an average of 12 months. After completing the program, residents can opt to enter the transitional phase of our program for up to 6 months which provides housing, meals, and daily essentials while you begin searching for employment and permanent housing.",
     "website": "https://www.rescuemissionga.com/",
     "bestFor": "A year-long residential recovery program",
-    "bestForWhy": "Free 12-month faith-based recovery with housing, counseling and work therapy, aimed at steady work and housing.",
+    "bestForWhy": "our life-recovery program is free and includes housing, meals, daily essentials, and all program components.",
     "bestForNeed": "support",
     "doors": [
       "support"
-    ]
-  },
-  "other-faith": {
-    "name": "Other Faith/Community Programs",
-    "category": "faith-based",
-    "tags": [
-      "Career Services",
-      "Economic Development"
     ],
-    "placeholder": "dots",
-    "description": "Various local churches and nonprofits that incorporate workforce readiness, soft skills, and job fairs into their outreach.",
-    "impact": "Provides a holistic community support system including internship placements and emergency assistance referrals.",
-    "website": "https://maconchamber.com/",
-    "bestFor": "Job readiness and job fairs through local churches",
-    "bestForWhy": "Informal outreach by congregations and community groups.",
-    "bestForNeed": "job",
-    "doors": [
-      "support"
-    ]
+    "source": {
+      "pages": [
+        "https://www.rescuemissionga.com/what-we-do/men/"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "transitional-center": {
     "name": "Macon Transitional Center Work Release Program",
@@ -754,16 +852,21 @@
       "Trades"
     ],
     "image": "assets/logos/Transitional center.jpeg",
-    "description": "The Macon Transitional Center is a 156-bed, minimum-security Georgia Department of Corrections facility housing adult male felons nearing the end of their sentences. Its central program is work release: about 138 beds are reserved for residents who leave daily to hold paying jobs with community employers, while other residents work on-site in food service, laundry, and building maintenance. Beyond employment itself, the center provides job-readiness training, GED preparation, career-center services, and substance-abuse and fatherhood programming. It is one of 12 Reentry and Cognitive Programming centers the Georgia Department of Corrections operates statewide.",
-    "impact": "Work-release residents at the Macon center hold real jobs with area employers and build a recent, verifiable work history before release; wages are applied to room and board and family support, with remaining funds saved until release. Georgia DOC research on this reentry model found participants up to one-third more likely to remain crime-free after release.",
+    "description": "House offenders in a safe and supportive setting that creates opportunities for positive change and reinforces moral behavior and meaningful employment, which facilitates appropriate community housing and successful citizenship within the community to which they return. … The remaining beds available for offenders assigned to the work release program are 138.",
     "website": "https://gdc.georgia.gov/locations/macon-transitional-center",
-    "bestFor": "Work release: paid jobs before release",
-    "bestForWhy": "About 138 of its 156 beds are for men working daily jobs with local employers at the end of a prison sentence.",
+    "bestFor": "Work release before re-entry",
+    "bestForWhy": "The remaining beds available for offenders assigned to the work release program are 138.",
     "bestForNeed": "support",
     "doors": [
       "support",
       "employers"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://gdc.georgia.gov/locations/macon-transitional-center"
+      ],
+      "checked": "2026-12-02"
+    }
   },
   "drc": {
     "name": "Macon Day Reporting Center",
@@ -773,14 +876,19 @@
       "Career Services"
     ],
     "image": "assets/logos/MBC-Color-Seal-150x150.png",
-    "description": "The Macon Day Reporting Center operates as part of the Georgia Department of Community Supervision's statewide DRC network — a non-residential, supervision-ordered alternative for higher-risk, higher-need probationers and parolees, serving the Macon judicial circuit (Bibb, Crawford, and Peach counties). Participants move through three phases — Detox/Behavior Stabilization, Sobriety/Employment, and Aftercare — combining intensive counseling and cognitive-behavioral programming with substance-abuse treatment, peer mentoring, and dedicated employment and educational specialist support.",
-    "impact": "The program's goal is to increase justice-involved participants' education levels and employability so they can be restored to their communities as a community-based alternative to incarceration for the Macon-Crawford-Peach circuit.",
+    "description": "Day Reporting Centers (DRCs) are community-based programs that are highly structured, non-residential alternatives targeting high-risk/high-need individuals under supervision. Intensive programming targets substance use, mental health, and/or cognitive/behavioral issues through counseling/educational programming and close supervision. … DRC’s operate in three phases: Detox/Behavior Stabilization, Sobriety/Employment, and Aftercare.",
     "website": "https://dcs.georgia.gov/reentry-services/community-resources",
     "bestFor": "Probation and parole support with employment help",
-    "bestForWhy": "A court-ordered day program combining treatment, counseling and dedicated employment and education specialists.",
+    "bestForWhy": "Education/Employment Specialists assist with identifying resources for individuals who encounter barriers to educational and employment programs",
     "bestForNeed": "support",
     "doors": [
       "support"
-    ]
+    ],
+    "source": {
+      "pages": [
+        "https://dcs.georgia.gov/operations-support/drcs"
+      ],
+      "checked": "2026-12-02"
+    }
   }
 }

@@ -162,8 +162,8 @@
       "credential": "Master of Education"
     },
     {
-      "org": "goodwill",
-      "name": "Culinary Arts (Helms College)",
+      "org": "helms",
+      "name": "Culinary Arts",
       "earn": "diploma",
       "credential": "Diploma (an AAS is also offered)",
       "length": "About 12 months",
@@ -178,8 +178,8 @@
       ]
     },
     {
-      "org": "goodwill",
-      "name": "HVAC/R (Helms College)",
+      "org": "helms",
+      "name": "HVAC/R",
       "earn": "diploma",
       "length": "About 12 months",
       "bucket": "months",
@@ -194,8 +194,8 @@
       ]
     },
     {
-      "org": "goodwill",
-      "name": "Medical Assistant (Helms College)",
+      "org": "helms",
+      "name": "Medical Assistant",
       "earn": "diploma",
       "length": "About 12 months",
       "bucket": "months",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "org": "goodwill",
-      "name": "Retail Operations Management (Helms College)",
+      "org": "helms",
+      "name": "Retail Operations Management",
       "earn": "associate",
       "credential": "Associate degree",
       "length": "About 2 years",
@@ -298,31 +298,6 @@
       "leadsTo": "Needs a diploma or GED, one year of algebra, and an aptitude test."
     },
     {
-      "org": "workforce-dev",
-      "name": "E3 Career Jumpstart",
-      "earn": "certificate",
-      "credential": "Central Georgia Tech credentials such as forklift and CPR/First Aid",
-      "length": "4 weeks",
-      "bucket": "weeks",
-      "field": "logistics",
-      "cost": "Free for eligible residents",
-      "url": "https://www.maconbibb.us/workforcetrainingprograms/",
-      "leadsTo": "Entry-level advanced manufacturing and warehouse jobs. Info sessions Tuesdays: 478-751-6160.",
-      "verify": true
-    },
-    {
-      "org": "eckerd",
-      "name": "Paxen youth career pathways (ages 16–24)",
-      "earn": "certificate",
-      "credential": "GED plus industry certifications",
-      "length": "Months, with follow-up support",
-      "bucket": "months",
-      "field": "basic",
-      "cost": "Free for eligible young adults",
-      "url": "https://eckerd.org/jobs-training/ga-middlega/",
-      "leadsTo": "Paid work experience and job placement for out-of-school young adults."
-    },
-    {
       "org": "job-corps",
       "name": "Job Corps residential career training (ages 16–24)",
       "earn": "certificate",
@@ -349,7 +324,7 @@
       "bucket": "months",
       "field": "basic",
       "cost": "Free for eligible clients",
-      "url": "https://southernusa.salvationarmy.org/uss/news/goodwill-and-the-salvation-army-join-forces-in-macon-georgia",
+      "url": "https://www.salvationarmyusa.org/stories/goodwill-and-the-salvation-army-join-forces-in-macon-georgia/",
       "leadsTo": "Requires at least a high school diploma.",
       "verify": true
     },
