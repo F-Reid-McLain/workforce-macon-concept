@@ -84,7 +84,9 @@
     function update() {
         const query  = buildQuery();
         const height = Math.max(parseInt(heightEl.value, 10) || 800, 100);
-        const src    = 'https://maconworkforce.com/navigator.html' + (query ? '?' + query : '');
+        // The Navigator on whatever address this page is served from, so the code always matches the
+        // site a partner is looking at (the site's final domain isn't settled yet)
+        const src    = new URL('navigator.html', location.href).href.split('?')[0].split('#')[0] + (query ? '?' + query : '');
 
         // Map-only mode's fullscreen button escapes the iframe via the real
         // Fullscreen API (requestFullscreen), which browsers block by default
