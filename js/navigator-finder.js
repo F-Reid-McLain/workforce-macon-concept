@@ -408,7 +408,7 @@
             .map(([k, v]) => `<option value="${k}">${esc(v)} (${programs.filter(p => p.field === k).length})</option>`).join('');
         qEl.value = state.q; fieldEl.value = state.field; onlineEl.checked = state.online;
         const orgTotal = Object.keys(orgs).length;
-        DEFAULT_NOTE = `${orgTotal} organizations and ${programs.length.toLocaleString()} programs across Greater Macon, by the kind of help they offer.`;
+        DEFAULT_NOTE = `${orgTotal} organizations and ${programs.length.toLocaleString()} programs, grouped on the map by the kind of help they offer.`;
         if (state.len.size || state.earn.size || state.online) { filtersPanel.hidden = false; filtersBtn.setAttribute('aria-expanded', 'true'); filtersBtn.classList.add('is-open'); }
         renderFields();
         ready = true;

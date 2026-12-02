@@ -165,11 +165,11 @@ function setMapInteractionFrozen(frozen) {
 const structuralNodes = [
   { id: "hub",                name: "Workforce Macon",          type: "hub",         size: 30, image: "" },
   { id: "colleges",           name: "Colleges",                           type: "major-group", size: 23, image: "", icon: "graduation-cap" },
-  { id: "faith-based",        name: "Faith Based",                        type: "major-group", size: 23, image: "", icon: "heart" },
-  { id: "special-population", name: "Special Population and Re Entry",    type: "major-group", size: 23, image: "", icon: "users" },
+  { id: "faith-based",        name: "Faith-Based",                        type: "major-group", size: 23, image: "", icon: "heart" },
+  { id: "special-population", name: "Special Populations and Re-Entry",    type: "major-group", size: 23, image: "", icon: "users" },
   { id: "job-training",       name: "Job Training and Career Services",   type: "major-group", size: 23, image: "", icon: "briefcase" },
   { id: "community-dev",      name: "Community and Economic Development", type: "major-group", size: 23, image: "", icon: "building" },
-  { id: "k12-secondary",      name: "K-12 and Secondary",                 type: "major-group", size: 23, image: "", icon: "book-open" }
+  { id: "k12-secondary",      name: "K-12 and Career Academies",                 type: "major-group", size: 23, image: "", icon: "book-open" }
 ];
 
 // Simple Feather/Lucide-style line icons (24x24 viewBox, stroke-based) used
