@@ -11,6 +11,7 @@
     window.addEventListener('resize', applyOffset);
 
     let lastY = window.scrollY;
+    if (document.getElementById('section-commute')) document.body.classList.toggle('at-opening', window.scrollY <= 40);
     const THRESHOLD = 6;
 
     // Pages with the mobile jump-nav (currently just Workforce Data) dock it
@@ -41,6 +42,7 @@
             header.classList.remove('header-hidden');
         }
         header.classList.toggle('scrolled', currentY > 10);
+        if (pinned) document.body.classList.toggle('at-opening', currentY <= 40);   // the section rail waits for the first scroll (css/commute-intro.css)
         lastY = currentY;
     }, { passive: true });
 })();

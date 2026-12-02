@@ -268,9 +268,10 @@ body.ci-presenting .ci-present-hint { display: block; }
 @keyframes ci-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 .ci-skip { display: block; margin-top: 1.4rem; font-size: 0.82rem; color: #b8c3d3; }
 
-/* The page's section menu stays on the right through the story too, so readers can jump ahead
-   (it used to step aside while the story was on screen) */
-.page-jumpnav { transition: opacity 0.3s; }
+/* The page's section menu stays on the right through the story too, so readers can jump ahead,
+   but not over the opening: it fades in once the reader starts scrolling (js/nav.js sets .at-opening) */
+.page-jumpnav { transition: opacity 0.4s; }
+body.at-opening .page-jumpnav { opacity: 0; pointer-events: none; }
 
 @media (max-width: 768px) {
     .ci-step { align-items: flex-end; padding: 0 0.75rem 6vh; }
