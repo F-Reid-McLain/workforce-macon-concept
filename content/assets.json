@@ -898,7 +898,9 @@
       "Legal Services",
       "Career Services"
     ],
-    "placeholder": "dots",
+    "image": "assets/logos/middle-georgia-justice.png",
+    "logoFit": "contain",
+    "logoBg": "#ffffff",
     "description": "Middle Georgia Justice offers direct representation and assistance in our Self-Help Center for legal issues regarding probate law, family law, and criminal history relief. … Examples of criminal history relief include expungement of criminal records and clearing up record errors. … Many Georgians, however, get arrested and end up with a criminal record that impedes their pursuit of decent employment and housing.",
     "website": "https://www.mgajustice.org/",
     "bestFor": "Help clearing criminal records that stand in the way of jobs and housing",
