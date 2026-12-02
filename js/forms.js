@@ -317,7 +317,7 @@ function updateInfoPanelPreview() {
 
     let html = description
         ? `<p>${escapeHtml(description)}</p>`
-        : `<p class="node-preview-placeholder">Your description will show up here as you type it below — exactly as visitors will see it when they click on your organization on the map.</p>`;
+        : `<p class="node-preview-placeholder">Your description will show up here as you type it below, roughly as visitors will see it when they click on your organization on the map.</p>`;
 
     if (impact) html += `<p><strong>Community Impact:</strong> ${escapeHtml(impact)}</p>`;
 
