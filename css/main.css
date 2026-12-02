@@ -177,6 +177,13 @@ body.embed-mode .viz-container {
 @media (max-width: 374px) {
     .logo h1 { letter-spacing: 0.5px; }
 }
+/* The narrowest phones (320px: the first iPhone SE, or Display Zoom): a step smaller again,
+   or the ☰ was pushed off the right edge */
+@media (max-width: 359px) {
+    .logo h1 { font-size: 1.05rem; letter-spacing: 0.3px; }
+    .logo-chamber { margin-left: 8px; padding-left: 8px; }
+    .logo-chamber img { height: 17px; }
+}
 
 .logo .accent {
     font-weight: 300;
