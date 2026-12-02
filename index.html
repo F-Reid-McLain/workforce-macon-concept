@@ -68,6 +68,7 @@
         <link rel="preload" href="data/major-highways.geojson" as="fetch" crossorigin>
 </head>
 <body class="page-home">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <!-- Phones turned sideways: too short a screen for the maps and tools, so a card asks to turn upright (css/scenes-phone.css) -->
     <div class="turn-upright" role="dialog" aria-labelledby="turn-upright-title">
         <div class="turn-upright__card">
@@ -102,7 +103,7 @@
         </div>
     </header>
 
-    <main class="main-content">
+    <main class="main-content" id="main" tabindex="-1">
         <!-- Welcome + commuting intro: a short 3D scroll story (js/commute-intro.js) -->
         <section class="ci" id="section-commute" aria-label="How Middle Georgia commutes to Macon-Bibb">
             <div class="ci-stage" id="ci-stage" data-pad-left="400" data-pad-breakpoint="900">

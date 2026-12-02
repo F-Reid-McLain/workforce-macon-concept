@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="css/navigator.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <script>
       document.body.classList.toggle('embed-mode', new URLSearchParams(location.search).get('embed') === '1');
       if (new URLSearchParams(location.search).get('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light');
@@ -46,7 +47,7 @@
         </div>
     </header>
 
-    <main class="main-content">
+    <main class="main-content" id="main" tabindex="-1">
       <div class="finder">
         <!-- Hero: the whole ecosystem, live. It lights up the organizations behind what's showing below;
              "Explore" opens it full size (js/navigator-minimap.js). Map-only embeds show just the map. -->
@@ -157,7 +158,7 @@
                     </div>
                 </div>
 
-                <div class="finder-status" id="finder-status" hidden>
+                <div class="finder-status" id="finder-status" role="status" aria-live="polite" hidden>
                     <p class="finder-count" id="finder-count" aria-live="polite"></p>
                     <button type="button" class="finder-clear" id="finder-clear">Clear all</button>
                 </div>
@@ -189,7 +190,7 @@
         <div class="modal-content">
             <div class="modal-header">
                 <h2 id="modal-title">Asset Name</h2>
-                <span class="close">&times;</span>
+                <button type="button" class="close" aria-label="Close">&times;</button>
             </div>
             <div class="modal-body">
                 <div id="modal-content">Loading...</div>
@@ -202,7 +203,7 @@
         <div class="modal-content link-confirm-content">
             <div class="modal-header">
                 <h2>Open External Link?</h2>
-                <span class="close" id="link-confirm-close">&times;</span>
+                <button type="button" class="close" id="link-confirm-close" aria-label="Close">&times;</button>
             </div>
             <div class="modal-body">
                 <p>Open <strong id="link-confirm-label"></strong> in a new tab?</p>
@@ -255,6 +256,7 @@
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="js/viz-engine.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/dialogs.js"></script>
     <script src="js/directory.js"></script>
     <script src="js/search.js"></script>
     <script src="js/navigator-finder.js"></script>

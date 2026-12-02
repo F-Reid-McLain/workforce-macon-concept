@@ -145,7 +145,7 @@
         document.getElementById('finder-filters-btn').innerHTML = n ? `Filters <b>${n}</b>` : 'Filters';
         document.querySelectorAll('.door').forEach(d => {
             const on = d.dataset.door === state.door;
-            d.classList.toggle('is-on', on); d.setAttribute('aria-selected', String(on));
+            d.classList.toggle('is-on', on); d.setAttribute('aria-selected', String(on)); d.tabIndex = on ? 0 : -1;   // (one tab stop for the set; arrows move within it)
         });
     }
     function logo(org) {
@@ -305,6 +305,16 @@
         const d = e.target.closest('.door');
         if (!d || d.dataset.door === state.door) return;
         state.door = d.dataset.door; limit = PAGE; update();
+    });
+    // Keyboard: the three sections are tabs, so the arrow keys (and Home/End) move between them
+    document.querySelector('.doors').addEventListener('keydown', e => {
+        const doors = [...document.querySelectorAll('.door')], i = doors.indexOf(document.activeElement);
+        if (i < 0) return;
+        const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: doors.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        const d = doors[(to + doors.length) % doors.length];
+        d.focus(); d.click();
     });
     document.querySelector('.finder-filters').addEventListener('click', e => {
         const b = e.target.closest('.fchip');

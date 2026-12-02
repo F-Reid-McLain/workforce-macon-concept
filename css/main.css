@@ -1583,3 +1583,17 @@ body.embed-mode .viz-container {
 @media (pointer: coarse) {
     input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]), select, textarea { font-size: 16px !important; }
 }
+
+/* ===== ACCESSIBILITY ===== */
+/* Skip link: hidden until a keyboard user tabs to it, then the first thing on screen */
+.skip-link {
+    position: absolute; left: 12px; top: -100px; z-index: 3000;
+    padding: 10px 16px; border-radius: 8px; background: var(--color-accent, #f2c46b); color: #1b1608;
+    font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
+#main:focus { outline: none; }   /* (the skip link's target; it isn't a control) */
+/* Text fields: a soft gold ring as well as the gold border, so focus is easy to spot */
+.form-input:focus, .form-textarea:focus, .form-select:focus, .tool-search input:focus, .finder-select select:focus {
+    box-shadow: 0 0 0 3px rgba(242, 196, 107, 0.28);
+}
