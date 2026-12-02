@@ -14,23 +14,19 @@
     "links": [
       {
         "label": "School of Aviation",
-        "url": "https://www.mga.edu/aviation/index.php",
-        "description": "One of only nine U.S. institutions offering FAA-certified flight training, air traffic management, and aviation maintenance together."
+        "url": "https://www.mga.edu/aviation/index.php"
       },
       {
         "label": "School of Business",
-        "url": "https://www.mga.edu/business/index.php",
-        "description": "Business degree programs from the associate through master's level, including accounting, management, and marketing."
+        "url": "https://www.mga.edu/business/index.php"
       },
       {
-        "label": "School of Health Sciences",
-        "url": "https://www.mga.edu/health-sciences/index.php",
-        "description": "Home to MGA's accredited nursing program, offering both pre-licensure BSN and ASN pathways."
+        "label": "College of Nursing & Allied Health",
+        "url": "https://www.mga.edu/nursing-allied-health/index.php"
       },
       {
         "label": "School of Computing",
-        "url": "https://www.mga.edu/computing/index.php",
-        "description": "An ABET-accredited BS in Information Technology, and a designated National Center of Academic Excellence in Cyber Defense Education."
+        "url": "https://www.mga.edu/computing/index.php"
       }
     ],
     "website": "https://www.mga.edu/center-career-leadership-development/index.php",
@@ -60,28 +56,23 @@
     "links": [
       {
         "label": "School of Engineering",
-        "url": "https://engineering.mercer.edu/",
-        "description": "750+ students study biomedical, environmental, and electrical engineering, supported by Mercer's Fabrication Lab."
+        "url": "https://engineering.mercer.edu/"
       },
       {
         "label": "Stetson-Hatcher School of Business",
-        "url": "https://business.mercer.edu/",
-        "description": "AACSB-accredited school offering BBA, MBA, and MS programs."
+        "url": "https://business.mercer.edu/"
       },
       {
         "label": "School of Medicine",
-        "url": "https://medicine.mercer.edu/",
-        "description": "Built around a rural-health mission dating to 1982, training physicians for underserved Georgia communities."
+        "url": "https://medicine.mercer.edu/"
       },
       {
         "label": "School of Law",
-        "url": "https://law.mercer.edu/",
-        "description": "Founded in 1873, Mercer's JD program has graduated more than 7,000 attorneys."
+        "url": "https://law.mercer.edu/"
       },
       {
         "label": "College of Health Professions",
-        "url": "https://chp.mercer.edu/",
-        "description": "Clinical doctoral and master's programs including physical therapy, physician assistant studies, and public health."
+        "url": "https://chp.mercer.edu/"
       }
     ],
     "website": "https://career.mercer.edu/",
@@ -233,23 +224,19 @@
     "links": [
       {
         "label": "Greater Career Works",
-        "url": "https://www.greatercareerworks.org/",
-        "description": "The Chamber's free career-navigation platform with 900+ career cards covering local job data and training links."
+        "url": "https://www.greatercareerworks.org/"
       },
       {
         "label": "Chamber Workforce Page",
-        "url": "https://maconchamber.com/what-we-do/workforce/",
-        "description": "Overview of the Chamber's workforce-development pillar and the initiatives it runs or funds."
+        "url": "https://maconchamber.com/what-we-do/workforce/"
       },
       {
         "label": "Forward Macon",
-        "url": "https://maconchamber.com/forward-macon/",
-        "description": "The Chamber's nonprofit arm, funding longer-term workforce, talent-attraction, and neighborhood-revitalization initiatives."
+        "url": "https://maconchamber.com/forward-macon/"
       },
       {
         "label": "Choose Macon",
-        "url": "https://choosemacon.com/",
-        "description": "The Chamber's talent-attraction initiative marketing Macon-Bibb as a relocation and career destination."
+        "url": "https://choosemacon.com/"
       }
     ],
     "website": "https://maconchamber.com/",
@@ -279,13 +266,11 @@
     "links": [
       {
         "label": "MBCIA Workforce Page",
-        "url": "https://mbcia.com/doing-business/workforce/",
-        "description": "How MBCIA connects expanding and relocating employers to Georgia Quick Start and local training providers."
+        "url": "https://mbcia.com/doing-business/workforce/"
       },
       {
         "label": "Aviation Workforce Training Center",
-        "url": "https://www.centralgatech.edu/macon-bibb-industrial-authority-robins-afb-cgtc-announce-aviation-workforce-training-and-sustainment-center",
-        "description": "A joint MBCIA, Robins Air Force Base, and CGTC training center at the former Boeing facility at Middle Georgia Regional Airport."
+        "url": "https://www.centralgatech.edu/macon-bibb-industrial-authority-robins-afb-cgtc-announce-aviation-workforce-training-and-sustainment-center"
       }
     ],
     "website": "https://mbcia.com/",
@@ -315,23 +300,19 @@
     "links": [
       {
         "label": "Find a Job",
-        "url": "https://choosemacon.com/find-a-job/",
-        "description": "Choose Macon's job board featuring open positions with local employers."
+        "url": "https://choosemacon.com/find-a-job/"
       },
       {
         "label": "Reskilling & Upskilling",
-        "url": "https://choosemacon.com/work/reskilling-upskilling/",
-        "description": "Connects workers directly to the region's training network, including WorkSource, Greater Career Works, and CGTC."
+        "url": "https://choosemacon.com/work/reskilling-upskilling/"
       },
       {
         "label": "Major Employers",
-        "url": "https://choosemacon.com/work/major-employers/",
-        "description": "A directory profiling Macon-Bibb's largest employers across key industries."
+        "url": "https://choosemacon.com/work/major-employers/"
       },
       {
         "label": "Military & Veteran Resources",
-        "url": "https://choosemacon.com/work/military-and-veteran-resources/",
-        "description": "Resources aimed at helping military members and veterans transition into local careers."
+        "url": "https://choosemacon.com/work/military-and-veteran-resources/"
       }
     ],
     "website": "https://choosemacon.com/",
@@ -362,13 +343,11 @@
     "links": [
       {
         "label": "Business and Nonprofit Center",
-        "url": "https://bibblib.org/services/business_nonprofit_center/index.php",
-        "description": "Free public access to paid research databases and one-on-one help with grant and business planning."
+        "url": "https://bibblib.org/services/business_nonprofit_center/index.php"
       },
       {
         "label": "Computer Classes",
-        "url": "https://bibblib.org/services/computer___internet_access/computer_classes.php",
-        "description": "Free computer, digital-literacy, and resume/job-search classes open to the public."
+        "url": "https://bibblib.org/services/computer___internet_access/computer_classes.php"
       }
     ],
     "website": "https://bibblib.org/",
@@ -399,23 +378,19 @@
     "links": [
       {
         "label": "Entrepreneur's Academy",
-        "url": "https://newtownmacon.com/business-resources/entrepreneurs-academy/",
-        "description": "Business coaching for people launching or sustaining a downtown Macon enterprise."
+        "url": "https://newtownmacon.com/business-resources/entrepreneurs-academy/"
       },
       {
         "label": "Small Business Loans",
-        "url": "https://newtownmacon.com/business-resources/small-business-loans/",
-        "description": "Direct financing for downtown businesses and property redevelopment through NewTown Loans."
+        "url": "https://newtownmacon.com/business-resources/small-business-loans/"
       },
       {
-        "label": "Downtown Diversity Initiative",
-        "url": "https://newtownmacon.com/business-resources/downtown-diversity-initiative/",
-        "description": "Support aimed at growing a more diverse pool of downtown business owners."
+        "label": "Habersham Downtown Dreams Initiative",
+        "url": "https://newtownmacon.com/business-resources/downtown-diversity-initiative/"
       },
       {
         "label": "Coworking",
-        "url": "https://newtownmacon.com/business-resources/coworking/",
-        "description": "Shared workspace for downtown entrepreneurs and small businesses."
+        "url": "https://newtownmacon.com/business-resources/coworking/"
       }
     ],
     "website": "https://newtownmacon.com/",
@@ -444,13 +419,6 @@
     "image": "assets/logos/mgrc.png",
     "logoFit": "contain",
     "description": "The Regional Commission supports member governments and local economic development agencies by providing demographic information requested by prospects; meeting with prospects; mapping available properties and buildings; structuring deals; assisting with the industrial site certification process; serving as a liaison between federal, state, and local economic development resources; and assisting with site selection and development.",
-    "links": [
-      {
-        "label": "Workforce Development News",
-        "url": "https://www.middlegeorgiarc.org/category/news/workforce-news/",
-        "description": "Updates and RFPs from MGRC's role as fiscal agent for the Macon-Bibb Workforce Development Board."
-      }
-    ],
     "website": "https://www.middlegeorgiarc.org/",
     "bestFor": "Regional planning and economic development support",
     "bestForWhy": "We are Committed to serving the local governments in Middle Georgia since 1965.",
@@ -506,18 +474,15 @@
     "links": [
       {
         "label": "Helms College",
-        "url": "https://www.helms.edu/",
-        "description": "the career college sponsored by Goodwill of Middle Georgia and the CSRA"
+        "url": "https://www.helms.edu/"
       },
       {
         "label": "Career Services",
-        "url": "https://www.goodwillworks.org/careers-education/career-services/",
-        "description": "Job leads, resume writing, and interview preparation for job seekers."
+        "url": "https://www.goodwillworks.org/careers-and-education/career-services/"
       },
       {
         "label": "Education & Training Programs",
-        "url": "https://www.goodwillworks.org/careers-education/education/",
-        "description": "GED prep, ESL classes, and short-term certificate programs in healthcare, trades, and hospitality."
+        "url": "https://www.goodwillworks.org/careers-and-education/education/"
       }
     ],
     "website": "https://www.goodwillworks.org/",
@@ -577,13 +542,11 @@
     "links": [
       {
         "label": "Apprenticeship Program",
-        "url": "https://www.ibew1316.org/apprenticeship",
-        "description": "Details on the tuition-free, paid electrical apprenticeship and how to apply."
+        "url": "https://ibew1316.org/apprenticeship"
       },
       {
         "label": "Macon Electrical Training Center",
-        "url": "https://www.maconetc.org/",
-        "description": "The JATC training center where IBEW Local 1316 apprentices take classroom instruction."
+        "url": "https://www.maconetc.org/"
       }
     ],
     "website": "https://www.ibew1316.org/",
@@ -639,8 +602,7 @@
     "links": [
       {
         "label": "Supported Employment Program",
-        "url": "https://thearcmacon.org/supported-employment",
-        "description": "Job coaching and job development to help adults with intellectual and developmental disabilities obtain and keep community jobs."
+        "url": "https://www.thearcmacon.org/supported-employment"
       }
     ],
     "website": "https://www.thearcmacon.org/",
@@ -695,18 +657,15 @@
     "links": [
       {
         "label": "For Job Seekers",
-        "url": "https://middlegaworks.com/for-job-seekers/",
-        "description": "Career services, tuition assistance, and training programs available to job seekers in the 11-county region."
+        "url": "https://middlegaworks.com/for-job-seekers/apply-now/find-a-job/"
       },
       {
         "label": "Apply for Services",
-        "url": "https://middlegaworks.com/for-job-seekers/apply-now/apply-for-services/",
-        "description": "The application used to determine WIOA eligibility for career and training services."
+        "url": "https://middlegaworks.com/for-job-seekers/apply-now/apply-for-services/"
       },
       {
         "label": "About WorkSource Middle Georgia",
-        "url": "https://middlegaworks.com/about/",
-        "description": "Background on the Middle Georgia Consortium and the WIOA hub it has operated since 1974."
+        "url": "https://middlegaworks.com/about/"
       }
     ],
     "website": "https://middlegaworks.com/",
@@ -760,13 +719,11 @@
     "links": [
       {
         "label": "Adult Education Home",
-        "url": "https://www.centralgatech.edu/adult-education",
-        "description": "GED/HiSET prep, the Career+ High School Diploma pathway, and English literacy classes."
+        "url": "https://www.centralgatech.edu/adult-education"
       },
       {
         "label": "WIOA Program",
-        "url": "https://www.centralgatech.edu/student-services/wioa",
-        "description": "Funding and support services for eligible adult learners pursuing a GED or HiSET."
+        "url": "https://www.centralgatech.edu/student-services/wioa"
       }
     ],
     "website": "https://www.centralgatech.edu/adult-education",
@@ -795,14 +752,12 @@
     "description": "The Salvation Army is partnering with Goodwill Industries of Middle Georgia, Inc. (GIMG) and Helms Career Education on a first-of-its kind endeavor in Macon, Georgia. The organizations are joining forces in their mission to lift individuals out of poverty and homelessness by breaking down systematic barriers to employment and opening access to meaningful work opportunities.",
     "links": [
       {
-        "label": "Macon Shelter Services",
-        "url": "https://southernusa.salvationarmy.org/macon/provide-shelter",
-        "description": "Details on the Macon Corps' emergency and bridge-housing shelter programs."
+        "label": "Homelessness Services",
+        "url": "https://www.salvationarmyusa.org/usa-southern-territory/georgia/central-georgia/homelessness/"
       },
       {
-        "label": "Helms College",
-        "url": "https://www.helms.edu/",
-        "description": "Goodwill's workforce-training division, partnering with the Macon Corps on shelter-resident job training."
+        "label": "Partnership with Goodwill and Helms",
+        "url": "https://www.salvationarmyusa.org/stories/goodwill-and-the-salvation-army-join-forces-in-macon-georgia/"
       }
     ],
     "website": "https://www.salvationarmyusa.org/usa-southern-territory/georgia/central-georgia/",
@@ -912,8 +867,7 @@
     "links": [
       {
         "label": "Second Opportunity Desk",
-        "url": "https://www.mgajustice.org/the-desk/",
-        "description": "Welcome to the Second Opportunity Desk (“The Desk”)"
+        "url": "https://www.mgajustice.org/the-desk/"
       }
     ],
     "source": {
