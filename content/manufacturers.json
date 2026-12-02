@@ -1,5 +1,5 @@
 {
-  "about": "Manufacturers that opened, expanded or modernized in Macon-Bibb since 2015, and plants announced but not yet open (status 'coming'). Shown on the homepage's Industries title slide (js/growth-intro-map.js): each rises on the map in its first year, and hovering (or tapping) it shows its milestones. Jobs are as announced or as last reported, not counted. Each pin is checked against a physical address ('address'; 'located' says how): street numbers are geocoded with OpenStreetMap, and where the geocoder doesn't know a plant's private road, the plant's own building outline in OpenStreetMap is used. ArcelorMittal's site has no street number yet, so it sits at the end of Airport South Drive, where reports place it; First Quality Packaging Solutions sits on the Industrial Highway building that matches its reported size. Pins are close, not survey-exact. Not on the map: Agile Cold Storage (2024, refrigerated warehousing, not manufacturing). Also not on the map: Coca-Cola UNITED's Macon expansion (warehouse and distribution), Radius Recycling's aluminum separation plant and Complete Resources Management (recycling and waste), BrightFarms (greenhouse farming), Embraer, Stevens Aerospace and Dean Baldwin Painting (aircraft maintenance), and plants that opened before 2015, such as Aspen Products (announced 2013) and Johns Manville (1998).",
+  "about": "Manufacturers that opened, expanded or modernized in Macon-Bibb since 2015 with at least 100 jobs, and plants announced but not yet open (status 'coming'). Shown on the homepage's Industries title slide (js/growth-intro-map.js): each rises on the map in its first year, and hovering (or tapping) it shows its milestones. Jobs are as announced or as last reported, not counted. Each pin is checked against a physical address ('address'; 'located' says how): street numbers are geocoded with OpenStreetMap, and where the geocoder doesn't know a plant's private road, the plant's own building outline in OpenStreetMap is used. ArcelorMittal's site has no street number yet, so it sits at the end of Airport South Drive, where reports place it; First Quality Packaging Solutions sits on the Industrial Highway building that matches its reported size. Pins are close, not survey-exact. Not on the map: Agile Cold Storage (2024, refrigerated warehousing, not manufacturing). Also not on the map: Coca-Cola UNITED's Macon expansion (warehouse and distribution), Radius Recycling's aluminum separation plant and Complete Resources Management (recycling and waste), BrightFarms (greenhouse farming), Embraer, Stevens Aerospace and Dean Baldwin Painting (aircraft maintenance), and plants that opened before 2015, such as Aspen Products (announced 2013) and Johns Manville (1998). Under the 100-job floor, so not on the map: Mr. Chips (2015, 50 jobs) and Boogook Georgia (2023, 80 jobs).",
   "checked": "2026-10-22",
   "plants": [
     {
@@ -24,31 +24,6 @@
       "sources": [
         "https://www.plasticsnews.com/article/20150622/NEWS/150629989/first-quality-building-68-million-plant-in-georgia/",
         "https://www.packaging-gateway.com/news/first-quality-packaging-to-invest-68m-in-new-georgia-facility-4604268"
-      ]
-    },
-    {
-      "name": "Mr. Chips",
-      "short": "Mr. Chips",
-      "makes": "pickles & relish",
-      "year": 2015,
-      "status": "open",
-      "jobs": 50,
-      "jobsLabel": "50+ jobs",
-      "site": "Lillian Drive, Ocmulgee East Industrial Park (the former Plastican building)",
-      "address": "101 Lillian Drive, Macon, GA 31217",
-      "lat": 32.8033,
-      "lon": -83.5548,
-      "located": "street address geocoded with OpenStreetMap; address from the company and the Chamber directory",
-      "events": [
-        {
-          "year": 2015,
-          "text": "Opened a $10.5 million pickle plant in the former Plastican building; now more than 50 jobs"
-        }
-      ],
-      "sources": [
-        "https://mbcia.com/successstories1/mr-chips-inc/",
-        "https://covnews.com/news/state/ga-pickle-plant-could-create-50-jobs",
-        "https://mbcia.com/featured/ocmulgee-east-industrial-park-phase-3/"
       ]
     },
     {
@@ -191,33 +166,6 @@
         "https://gov.georgia.gov/press-releases/2019-11-13/irving-tissue-expand-create-150-jobs-macon",
         "https://gov.georgia.gov/press-releases/2024-11-21/gov-kemp-irving-tissue-expand-invest-600-million",
         "https://annualreport.mbcia.com/wp-content/uploads/2025/10/MBCIA-2025-Annual-Report-WEB-1-up.pdf"
-      ]
-    },
-    {
-      "name": "Boogook Georgia",
-      "short": "Boogook",
-      "makes": "fluid lines for cars",
-      "year": 2023,
-      "status": "open",
-      "jobs": 80,
-      "jobsLabel": "80 jobs",
-      "site": "Weaver Road, the former Brown & Williamson plant",
-      "address": "2600 Weaver Road, Macon, GA 31217",
-      "lat": 32.8154,
-      "lon": -83.5602,
-      "located": "street address geocoded with OpenStreetMap; address from the MBCIA",
-      "events": [
-        {
-          "year": 2023,
-          "text": "Chose Macon for its first U.S. plant, reviving the former Brown & Williamson factory"
-        },
-        {
-          "year": 2024,
-          "text": "Opened with 80 jobs, supplying Hyundai and Kia"
-        }
-      ],
-      "sources": [
-        "https://mbcia.com/boogook-georgia-llc/"
       ]
     },
     {
