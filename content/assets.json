@@ -890,5 +890,36 @@
       ],
       "checked": "2026-12-02"
     }
+  },
+  "mg-justice": {
+    "name": "Middle Georgia Justice",
+    "category": "special-population",
+    "tags": [
+      "Legal Services",
+      "Career Services"
+    ],
+    "placeholder": "dots",
+    "description": "Middle Georgia Justice offers direct representation and assistance in our Self-Help Center for legal issues regarding probate law, family law, and criminal history relief. … Examples of criminal history relief include expungement of criminal records and clearing up record errors. … Many Georgians, however, get arrested and end up with a criminal record that impedes their pursuit of decent employment and housing.",
+    "website": "https://www.mgajustice.org/",
+    "bestFor": "Help clearing criminal records that stand in the way of jobs and housing",
+    "bestForWhy": "We seek to change the face of justice by providing restorative justice to citizens of Bibb, Peach, Crawford, Houston, Monroe, Jones and Twiggs Counties who need a second opportunity",
+    "bestForNeed": "support",
+    "doors": [
+      "support"
+    ],
+    "links": [
+      {
+        "label": "Second Opportunity Desk",
+        "url": "https://www.mgajustice.org/the-desk/",
+        "description": "Welcome to the Second Opportunity Desk (“The Desk”)"
+      }
+    ],
+    "source": {
+      "pages": [
+        "https://www.mgajustice.org/get-help/",
+        "https://www.mgajustice.org/the-desk/"
+      ],
+      "checked": "2026-12-02"
+    }
   }
 }
