@@ -68,3 +68,22 @@ The flags catch what can be measured; look over the sheets too. At the page's fo
 ## Scroll recorder: `?debug=scroll`
 
 For scrolling that feels wrong on a real device, which no simulator can show: open the homepage with `?debug=scroll` at the end of the address (for example `index.html?debug=scroll`). A small panel in the corner records every wheel, touch and scroll event with its timing, plus every decision the page's own scrolling makes (settling onto a stop, holding at a stop, moving between phone scenes). Reproduce the problem, tap **Copy log**, and paste it. Nothing is sent anywhere, and without `?debug=scroll` the recorder doesn't run (`js/debug-scroll.js`).
+
+## Desktop and accessibility checks
+
+Four more checks, all run in Google Chrome through `puppeteer-core`. Serve the site first (`python3 -m http.server 8765` from the repo), or point them at another copy with `BASE=…`. Install their two libraries anywhere outside the repo and point `NODE_PATH` at them:
+
+    npm install --prefix /tmp/wf-tools puppeteer-core@24.10.0 axe-core@4.10.2
+    export NODE_PATH=/tmp/wf-tools/node_modules
+
+| Script | What it checks |
+|---|---|
+| `site-check.js` | Every page at four window sizes: page errors, failed files, broken links and images, sideways scrolling, content past the edge. Prints only problems. |
+| `visitor-check.js` | Uses the main features as a visitor would (searches, the donut, the county picker, the Navigator's sections and details, the forms, the embed builder). |
+| `a11y-axe.js` | axe-core's WCAG 2.1 A/AA rules on every page, desktop and phone. |
+| `a11y-keys.js` | Keyboard only: skip links, focus rings, the details dialog (focus in, Tab kept inside, Escape, focus back), the section tabs' arrow keys, the live result count. |
+| `page-weight.js` | First-visit download size, requests and biggest files per page; defaults to the live concept site. |
+
+Known false alarms: axe-core's "color-contrast" on the commuting story's off-screen cards (dimmed on purpose); the visitor check's "picking a job shows its pay" (its selector) and "comes back on the section you left" (the Navigator keeps its place in the address); the keyboard check's "focus lands off-screen" on About and the forms (smooth scrolling still moving).
+
+The Python test server is single-threaded and now and then drops a file. Errors like `fitVizView is not defined`, or an empty Navigator, usually mean a script didn't load: re-run, and compare with the live concept site before treating it as a bug.
